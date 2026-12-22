@@ -4,3 +4,6 @@ data/raw/*.tsv
 data/dist/
 __pycache__/
 *.pyc
+audit/fulltext/
+audit/audit_graph_*.npz
+audit/*.log
