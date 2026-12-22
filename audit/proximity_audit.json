@@ -1,0 +1,326 @@
+{
+ "threshold": 700,
+ "audit_seed": 7102026,
+ "graph": {
+  "audit_lcc_nodes": 15726,
+  "audit_lcc_edges": 234156,
+  "analysis_lcc_nodes": 15726,
+  "analysis_lcc_edges": 234156,
+  "nodes_agree": true,
+  "edges_agree": true
+ },
+ "modules_in_audit_graph": {
+  "M1": 34,
+  "M2": 15,
+  "M3": 13,
+  "M4": 15
+ },
+ "pairs": {
+  "dexrazoxane|M1": {
+   "observed_d_c": 1.2,
+   "null_mean": 1.7896,
+   "null_sd": 0.2205,
+   "n_perm": 1000,
+   "z": -2.674,
+   "empirical_p_two_sided": 0.012,
+   "analysis_record": {
+    "d_closest": 1.2,
+    "null_mean": 1.783,
+    "null_sd": 0.2199,
+    "z": -2.6511,
+    "n_perm": 1000,
+    "s_ab": 0.2335,
+    "n_module_genes": 34
+   }
+  },
+  "levothyroxine|M2": {
+   "observed_d_c": 1.5625,
+   "null_mean": 1.938,
+   "null_sd": 0.1425,
+   "n_perm": 1000,
+   "z": -2.636,
+   "empirical_p_two_sided": 0.008,
+   "analysis_record": {
+    "d_closest": 1.5625,
+    "null_mean": 1.9283,
+    "null_sd": 0.1383,
+    "z": -2.645,
+    "n_perm": 1000,
+    "s_ab": 0.2984,
+    "n_module_genes": 15
+   }
+  },
+  "levothyroxine|M3": {
+   "observed_d_c": 1.6875,
+   "null_mean": 2.1218,
+   "null_sd": 0.143,
+   "n_perm": 1000,
+   "z": -3.037,
+   "empirical_p_two_sided": 0.006,
+   "analysis_record": {
+    "d_closest": 1.6875,
+    "null_mean": 2.1259,
+    "null_sd": 0.1403,
+    "z": -3.1253,
+    "n_perm": 1000,
+    "s_ab": 0.4052,
+    "n_module_genes": 13
+   }
+  },
+  "dexrazoxane|M2": {
+   "observed_d_c": 2.0,
+   "null_mean": 1.8834,
+   "null_sd": 0.2441,
+   "n_perm": 1000,
+   "z": 0.478,
+   "empirical_p_two_sided": 0.8831,
+   "analysis_record": {
+    "d_closest": 2.0,
+    "null_mean": 1.8872,
+    "null_sd": 0.2473,
+    "z": 0.4561,
+    "n_perm": 1000,
+    "s_ab": 0.3,
+    "n_module_genes": 15
+   }
+  },
+  "dexrazoxane|M3": {
+   "observed_d_c": 2.2,
+   "null_mean": 2.1264,
+   "null_sd": 0.2471,
+   "n_perm": 1000,
+   "z": 0.298,
+   "empirical_p_two_sided": 1.1209,
+   "analysis_record": {
+    "d_closest": 2.2,
+    "null_mean": 2.1286,
+    "null_sd": 0.246,
+    "z": 0.2902,
+    "n_perm": 1000,
+    "s_ab": 0.7111,
+    "n_module_genes": 13
+   }
+  },
+  "dexrazoxane|M4": {
+   "observed_d_c": 2.0,
+   "null_mean": 1.93,
+   "null_sd": 0.2426,
+   "n_perm": 1000,
+   "z": 0.289,
+   "empirical_p_two_sided": 1.0569,
+   "analysis_record": {
+    "d_closest": 2.0,
+    "null_mean": 1.9486,
+    "null_sd": 0.2518,
+    "z": 0.2042,
+    "n_perm": 1000,
+    "s_ab": 0.45,
+    "n_module_genes": 15
+   }
+  }
+ },
+ "high_precision": {
+  "dexrazoxane|M1": {
+   "observed_d_c": 1.2,
+   "null_mean": 1.7889,
+   "null_sd": 0.2263,
+   "n_perm": 10000,
+   "z": -2.603,
+   "empirical_p_two_sided": 0.0182
+  },
+  "levothyroxine|M3": {
+   "observed_d_c": 1.6875,
+   "null_mean": 2.1279,
+   "null_sd": 0.1385,
+   "n_perm": 10000,
+   "z": -3.179,
+   "empirical_p_two_sided": 0.0016
+  }
+ },
+ "leave_one_target_out": {
+  "dexrazoxane|M1": {
+   "z_full": -2.674,
+   "per_target": {
+    "CP": {
+     "z_without": -2.014,
+     "delta_z": 0.66
+    },
+    "DPYS": {
+     "z_without": -3.827,
+     "delta_z": -1.153
+    },
+    "MAPK8": {
+     "z_without": -2.543,
+     "delta_z": 0.131
+    },
+    "TOP2A": {
+     "z_without": -2.522,
+     "delta_z": 0.152
+    },
+    "TOP2B": {
+     "z_without": -0.802,
+     "delta_z": 1.872
+    }
+   },
+   "largest_delta": [
+    "TOP2B",
+    {
+     "z_without": -0.802,
+     "delta_z": 1.872
+    }
+   ]
+  },
+  "levothyroxine|M2": {
+   "z_full": -2.636,
+   "per_target": {
+    "AHR": {
+     "z_without": -2.704,
+     "delta_z": -0.068
+    },
+    "F9": {
+     "z_without": -2.763,
+     "delta_z": -0.127
+    },
+    "IL4": {
+     "z_without": -2.696,
+     "delta_z": -0.06
+    },
+    "IRS4": {
+     "z_without": -2.334,
+     "delta_z": 0.302
+    },
+    "NFE2L2": {
+     "z_without": -2.518,
+     "delta_z": 0.118
+    },
+    "NKX2-5": {
+     "z_without": -2.81,
+     "delta_z": -0.174
+    },
+    "NOX3": {
+     "z_without": -2.237,
+     "delta_z": 0.399
+    },
+    "PAX8": {
+     "z_without": -2.802,
+     "delta_z": -0.166
+    },
+    "PPARG": {
+     "z_without": -2.664,
+     "delta_z": -0.028
+    },
+    "SERPINE1": {
+     "z_without": -2.418,
+     "delta_z": 0.218
+    },
+    "SLCO1B1": {
+     "z_without": -2.723,
+     "delta_z": -0.087
+    },
+    "TBL1X": {
+     "z_without": -2.708,
+     "delta_z": -0.072
+    },
+    "THBD": {
+     "z_without": -2.794,
+     "delta_z": -0.158
+    },
+    "THRA": {
+     "z_without": -2.703,
+     "delta_z": -0.067
+    },
+    "THRB": {
+     "z_without": -2.245,
+     "delta_z": 0.391
+    },
+    "TSHB": {
+     "z_without": -2.748,
+     "delta_z": -0.112
+    }
+   },
+   "largest_delta": [
+    "NOX3",
+    {
+     "z_without": -2.237,
+     "delta_z": 0.399
+    }
+   ]
+  },
+  "levothyroxine|M3": {
+   "z_full": -3.037,
+   "per_target": {
+    "AHR": {
+     "z_without": -2.512,
+     "delta_z": 0.525
+    },
+    "F9": {
+     "z_without": -3.066,
+     "delta_z": -0.029
+    },
+    "IL4": {
+     "z_without": -2.89,
+     "delta_z": 0.147
+    },
+    "IRS4": {
+     "z_without": -3.163,
+     "delta_z": -0.126
+    },
+    "NFE2L2": {
+     "z_without": -2.839,
+     "delta_z": 0.198
+    },
+    "NKX2-5": {
+     "z_without": -3.234,
+     "delta_z": -0.197
+    },
+    "NOX3": {
+     "z_without": -3.106,
+     "delta_z": -0.069
+    },
+    "PAX8": {
+     "z_without": -3.186,
+     "delta_z": -0.149
+    },
+    "PPARG": {
+     "z_without": -2.943,
+     "delta_z": 0.094
+    },
+    "SERPINE1": {
+     "z_without": -2.829,
+     "delta_z": 0.208
+    },
+    "SLCO1B1": {
+     "z_without": -3.6,
+     "delta_z": -0.563
+    },
+    "TBL1X": {
+     "z_without": -3.102,
+     "delta_z": -0.065
+    },
+    "THBD": {
+     "z_without": -2.755,
+     "delta_z": 0.282
+    },
+    "THRA": {
+     "z_without": -3.081,
+     "delta_z": -0.044
+    },
+    "THRB": {
+     "z_without": -3.081,
+     "delta_z": -0.044
+    },
+    "TSHB": {
+     "z_without": -3.114,
+     "delta_z": -0.077
+    }
+   },
+   "largest_delta": [
+    "AHR",
+    {
+     "z_without": -2.512,
+     "delta_z": 0.525
+    }
+   ]
+  }
+ }
+}

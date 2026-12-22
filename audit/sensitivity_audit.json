@@ -1,0 +1,151 @@
+{
+ "threshold": 700,
+ "audit_seed": 7102026,
+ "n_perm": 1000,
+ "A_directed_edge_restriction": {
+  "dexrazoxane|M1": {
+   "n_targets_all": 5,
+   "n_targets_directional": 2,
+   "directional_targets": [
+    "TOP2A",
+    "TOP2B"
+   ],
+   "z_all_targets_analysis": -2.6511,
+   "z_directional_only": -3.361,
+   "d_c_directional_only": 0.5
+  },
+  "levothyroxine|M2": {
+   "n_targets_all": 16,
+   "n_targets_directional": 3,
+   "directional_targets": [
+    "IL4",
+    "THRA",
+    "THRB"
+   ],
+   "z_all_targets_analysis": -2.645,
+   "z_directional_only": -1.71,
+   "d_c_directional_only": 1.3333333333333333
+  },
+  "levothyroxine|M3": {
+   "n_targets_all": 16,
+   "n_targets_directional": 3,
+   "directional_targets": [
+    "IL4",
+    "THRA",
+    "THRB"
+   ],
+   "z_all_targets_analysis": -3.1253,
+   "z_directional_only": -1.295,
+   "d_c_directional_only": 1.6666666666666667
+  },
+  "dexrazoxane|M2": {
+   "n_targets_all": 5,
+   "n_targets_directional": 2,
+   "directional_targets": [
+    "TOP2A",
+    "TOP2B"
+   ],
+   "z_all_targets_analysis": 0.4561,
+   "z_directional_only": 0.308,
+   "d_c_directional_only": 2.0
+  },
+  "dexrazoxane|M3": {
+   "n_targets_all": 5,
+   "n_targets_directional": 2,
+   "directional_targets": [
+    "TOP2A",
+    "TOP2B"
+   ],
+   "z_all_targets_analysis": 0.2902,
+   "z_directional_only": -0.32,
+   "d_c_directional_only": 2.0
+  },
+  "dexrazoxane|M4": {
+   "n_targets_all": 5,
+   "n_targets_directional": 2,
+   "directional_targets": [
+    "TOP2A",
+    "TOP2B"
+   ],
+   "z_all_targets_analysis": 0.2042,
+   "z_directional_only": 0.138,
+   "d_c_directional_only": 2.0
+  }
+ },
+ "B_negative_control_composition": {
+  "as_pre_registered": {
+   "controls": [
+    "levothyroxine",
+    "loratadine",
+    "montelukast",
+    "omeprazole",
+    "ranitidine"
+   ],
+   "cutoff_z": -1.6021,
+   "violations": [
+    {
+     "drug": "levothyroxine",
+     "module": "M2",
+     "z": -2.645
+    },
+    {
+     "drug": "levothyroxine",
+     "module": "M3",
+     "z": -3.1253
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  "levothyroxine_removed": {
+   "controls": [
+    "loratadine",
+    "montelukast",
+    "omeprazole",
+    "ranitidine"
+   ],
+   "cutoff_z": -1.6021,
+   "violations": [],
+   "verdict": "PASS"
+  },
+  "levothyroxine_replaced_by_finasteride": {
+   "controls": [
+    "finasteride",
+    "loratadine",
+    "montelukast",
+    "omeprazole",
+    "ranitidine"
+   ],
+   "cutoff_z": -1.6021,
+   "violations": [],
+   "verdict": "PASS"
+  },
+  "note": "exploratory; the recorded Gate 4 verdict is the pre-registered one and is not revised by this analysis"
+ },
+ "C_module_membership_PDGFRB": {
+  "m3_size_as_built": 13,
+  "m3_size_without_PDGFRB": 12,
+  "pairs": {
+   "dexrazoxane": {
+    "z_M3_as_built": 0.298,
+    "z_M3_without_PDGFRB": 0.095,
+    "delta": -0.203
+   },
+   "levothyroxine": {
+    "z_M3_as_built": -3.037,
+    "z_M3_without_PDGFRB": -2.97,
+    "delta": 0.067
+   },
+   "carvedilol": {
+    "z_M3_as_built": -1.028,
+    "z_M3_without_PDGFRB": -0.965,
+    "delta": 0.063
+   },
+   "valsartan": {
+    "z_M3_as_built": -0.405,
+    "z_M3_without_PDGFRB": -0.582,
+    "delta": -0.177
+   }
+  },
+  "note": "exploratory; M3 as built is retained for every recorded result"
+ }
+}

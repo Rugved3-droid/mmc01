@@ -1,0 +1,3200 @@
+{
+ "summary": {
+  "n_agents_audited": 22,
+  "n_agents_agreeing_with_analysis": 22,
+  "disagreements": [],
+  "protectants_with_no_dgidb_row_under_base_name": [
+   "atorvastatin",
+   "candesartan",
+   "dapagliflozin",
+   "enalapril",
+   "lisinopril",
+   "nebivolol"
+  ],
+  "n_protectants_with_no_base_name_row": 6,
+  "n_protectants_with_targets_in_lcc700": 16,
+  "median_direction_coverage_protectants_audit": 0.42
+ },
+ "agents": {
+  "dexrazoxane": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "DEXRAZOXANE"
+   ],
+   "dgidb_rows": 9,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "DEXRAZOXANE"
+   ],
+   "n_targets_mapped": 5,
+   "n_targets_in_lcc700": 5,
+   "targets_in_lcc700": [
+    "CP",
+    "DPYS",
+    "MAPK8",
+    "TOP2A",
+    "TOP2B"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.4,
+   "direction_coverage_analysis": 0.4,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "MAPK8": [
+     [
+      "NCI",
+      "NULL"
+     ],
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CP": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "TOP2A": [
+     [
+      "NCI",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ]
+    ],
+    "TOP2B": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ]
+    ],
+    "DPYS": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "enalapril": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "ENALAPRIL",
+    "ENALAPRIL MALEATE",
+    "ENALAPRILAT",
+    "ENALAPRILAT ANHYDROUS"
+   ],
+   "dgidb_rows": 27,
+   "base_name_in_dgidb": false,
+   "spellings_supplying_rows": [
+    "ENALAPRIL MALEATE",
+    "ENALAPRILAT ANHYDROUS"
+   ],
+   "n_targets_mapped": 19,
+   "n_targets_in_lcc700": 19,
+   "targets_in_lcc700": [
+    "ACE",
+    "ADRB2",
+    "AGT",
+    "APEX1",
+    "BDKRB2",
+    "CCN2",
+    "CYP3A4",
+    "DAPK3",
+    "DPP4",
+    "DSP",
+    "GSR",
+    "HSPA4",
+    "KDM4A",
+    "MAPK8",
+    "NOS1",
+    "PCGF3",
+    "PDE5A",
+    "PNPT1",
+    "TP53"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.105,
+   "direction_coverage_analysis": 0.105,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "CCN2": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "TP53": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "ADRB2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "DAPK3": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ],
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "DPP4": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "GSR": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "ACE": [
+     [
+      "NCI",
+      "NULL"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "NOS1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "PDE5A": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "KDM4A": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "DSP": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "HSPA4": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "MAPK8": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CYP3A4": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "AGT": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "BDKRB2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "PCGF3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "PNPT1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "APEX1": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "lisinopril": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "LISINOPRIL",
+    "LISINOPRIL HYDRATE",
+    "LISINOPRIL ANHYDROUS"
+   ],
+   "dgidb_rows": 12,
+   "base_name_in_dgidb": false,
+   "spellings_supplying_rows": [
+    "LISINOPRIL ANHYDROUS",
+    "LISINOPRIL HYDRATE"
+   ],
+   "n_targets_mapped": 9,
+   "n_targets_in_lcc700": 9,
+   "targets_in_lcc700": [
+    "ACE",
+    "ACE2",
+    "AGT",
+    "BDKRB2",
+    "DAPK3",
+    "EHMT2",
+    "MMP3",
+    "SHBG",
+    "VIP"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.222,
+   "direction_coverage_analysis": 0.222,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "ACE2": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ]
+    ],
+    "ACE": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ]
+    ],
+    "EHMT2": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "BDKRB2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "MMP3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "SHBG": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "AGT": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "DAPK3": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "VIP": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "candesartan": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "CANDESARTAN",
+    "CANDESARTAN CILEXETIL"
+   ],
+   "dgidb_rows": 20,
+   "base_name_in_dgidb": false,
+   "spellings_supplying_rows": [
+    "CANDESARTAN CILEXETIL"
+   ],
+   "n_targets_mapped": 15,
+   "n_targets_in_lcc700": 14,
+   "targets_in_lcc700": [
+    "ACADM",
+    "AGTR1",
+    "AR",
+    "CYP11B2",
+    "CYP3A4",
+    "DOT1L",
+    "EDN1",
+    "GPR83",
+    "KAT2A",
+    "KCNK3",
+    "PLEKHJ1",
+    "SH2B3",
+    "SULT1C3",
+    "USP1"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.143,
+   "direction_coverage_analysis": 0.143,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "AR": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "ACADM": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ],
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "USP1": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP3A4": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "KAT2A": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "AGTR1": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ]
+    ],
+    "DOT1L": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "SULT1C3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "PLEKHJ1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "GPR83": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "KCNK3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "SH2B3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP11B2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "EDN1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "valsartan": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "VALSARTAN"
+   ],
+   "dgidb_rows": 7,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "VALSARTAN"
+   ],
+   "n_targets_mapped": 3,
+   "n_targets_in_lcc700": 3,
+   "targets_in_lcc700": [
+    "ACADM",
+    "AGTR1",
+    "SLCO1B1"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.667,
+   "direction_coverage_analysis": 0.667,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "AGTR1": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "ACADM": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ],
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "SLCO1B1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "carvedilol": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "CARVEDILOL"
+   ],
+   "dgidb_rows": 40,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "CARVEDILOL"
+   ],
+   "n_targets_mapped": 26,
+   "n_targets_in_lcc700": 25,
+   "targets_in_lcc700": [
+    "ABCB1",
+    "ABCB7",
+    "ABO",
+    "ABR",
+    "ACAA1",
+    "ADRA1A",
+    "ADRA1B",
+    "ADRA1D",
+    "ADRB1",
+    "ADRB2",
+    "ADRB3",
+    "BAX",
+    "BAZ2B",
+    "CYP1A2",
+    "CYP2D6",
+    "DRD1",
+    "GJA1",
+    "GSR",
+    "LEP",
+    "NOS1",
+    "PPARA",
+    "RYR2",
+    "SLCO1B1",
+    "UGT2B7",
+    "XDH"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.44,
+   "direction_coverage_analysis": 0.44,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "BAZ2B": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "ABCB1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ADRA1D": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "CYP2D6": [
+     [
+      "FDA",
+      "NULL"
+     ]
+    ],
+    "PPARA": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "DRD1": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "UGT2B7": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "SLCO1B1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ADRB3": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "ADRA1A": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "ADRA1B": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "ADRB1": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "ADRB2": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "NCI",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "CYP1A2": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "GJA1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "LEP": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "BAX": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "ABO": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "NOS1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "RYR2": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "XDH": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "ABR": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "GSR": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "ACAA1": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "ABCB7": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ]
+   }
+  },
+  "metoprolol": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "METOPROLOL",
+    "METOPROLOL TARTRATE",
+    "METOPROLOL SUCCINATE",
+    "METOPROLOL FUMARATE"
+   ],
+   "dgidb_rows": 21,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "METOPROLOL",
+    "METOPROLOL FUMARATE",
+    "METOPROLOL SUCCINATE",
+    "METOPROLOL TARTRATE"
+   ],
+   "n_targets_mapped": 15,
+   "n_targets_in_lcc700": 13,
+   "targets_in_lcc700": [
+    "ABO",
+    "ABR",
+    "ACE",
+    "ADRA1D",
+    "ADRA2C",
+    "ADRB1",
+    "CYP2D6",
+    "NPY1R",
+    "OR10P1",
+    "PPARA",
+    "SLC25A31",
+    "SLC4A1",
+    "SNX9"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.231,
+   "direction_coverage_analysis": 0.231,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "ADRB1": [
+     [
+      "DTC",
+      "NULL"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "CYP2D6": [
+     [
+      "FDA",
+      "NULL"
+     ]
+    ],
+    "NPY1R": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "ADRA1D": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "OR10P1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "PPARA": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "SLC25A31": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "SLC4A1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ADRA2C": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ABR": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "SNX9": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ACE": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ABO": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ]
+   }
+  },
+  "nebivolol": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "NEBIVOLOL",
+    "NEBIVOLOL HYDROCHLORIDE"
+   ],
+   "dgidb_rows": 10,
+   "base_name_in_dgidb": false,
+   "spellings_supplying_rows": [
+    "NEBIVOLOL HYDROCHLORIDE"
+   ],
+   "n_targets_mapped": 6,
+   "n_targets_in_lcc700": 6,
+   "targets_in_lcc700": [
+    "ABO",
+    "ABR",
+    "ACAA1",
+    "ADRB1",
+    "ADRB2",
+    "CYP2D6"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.833,
+   "direction_coverage_analysis": 0.833,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "ADRB2": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "ADRB1": [
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ]
+    ],
+    "CYP2D6": [
+     [
+      "PharmGKB",
+      "NULL"
+     ],
+     [
+      "FDA",
+      "NULL"
+     ]
+    ],
+    "ACAA1": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "ABR": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "ABO": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ]
+   }
+  },
+  "bisoprolol": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "BISOPROLOL",
+    "BISOPROLOL FUMARATE"
+   ],
+   "dgidb_rows": 8,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "BISOPROLOL",
+    "BISOPROLOL FUMARATE"
+   ],
+   "n_targets_mapped": 4,
+   "n_targets_in_lcc700": 4,
+   "targets_in_lcc700": [
+    "ABO",
+    "ACY3",
+    "ADRB1",
+    "KCNH2"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.5,
+   "direction_coverage_analysis": 0.5,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "ADRB1": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "DTC",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "ACY3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "KCNH2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ABO": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ]
+   }
+  },
+  "spironolactone": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "SPIRONOLACTONE"
+   ],
+   "dgidb_rows": 21,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "SPIRONOLACTONE"
+   ],
+   "n_targets_mapped": 16,
+   "n_targets_in_lcc700": 16,
+   "targets_in_lcc700": [
+    "ABCB1",
+    "ADD1",
+    "ADIPOQ",
+    "AR",
+    "CCN2",
+    "CYP11B2",
+    "CYP1A1",
+    "CYP1A2",
+    "CYP1B1",
+    "CYP7B1",
+    "NOS3",
+    "NR1I2",
+    "NR3C2",
+    "PPARG",
+    "THRB",
+    "TNF"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.062,
+   "direction_coverage_analysis": 0.062,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "NOS3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ABCB1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ],
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "NR3C2": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ]
+    ],
+    "ADD1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "NR1I2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP11B2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "THRB": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "AR": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "PPARG": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP1A2": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "ADIPOQ": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CYP7B1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "TNF": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CYP1A1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CYP1B1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CCN2": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "eplerenone": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "EPLERENONE"
+   ],
+   "dgidb_rows": 6,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "EPLERENONE"
+   ],
+   "n_targets_mapped": 2,
+   "n_targets_in_lcc700": 2,
+   "targets_in_lcc700": [
+    "ATP1A1",
+    "NR3C2"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.5,
+   "direction_coverage_analysis": 0.5,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "NR3C2": [
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "ATP1A1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "atorvastatin": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "ATORVASTATIN",
+    "ATORVASTATIN CALCIUM",
+    "ATORVASTATIN CALCIUM TRIHYDRATE"
+   ],
+   "dgidb_rows": 60,
+   "base_name_in_dgidb": false,
+   "spellings_supplying_rows": [
+    "ATORVASTATIN CALCIUM TRIHYDRATE"
+   ],
+   "n_targets_mapped": 55,
+   "n_targets_in_lcc700": 52,
+   "targets_in_lcc700": [
+    "ABCA1",
+    "ABCB1",
+    "ACE",
+    "AGTR1",
+    "APOA5",
+    "APOB",
+    "BDKRB2",
+    "BGLAP",
+    "CACNA1S",
+    "CD40LG",
+    "CXCL10",
+    "CYP2C19",
+    "CYP3A4",
+    "CYP3A7",
+    "DRD3",
+    "FAS",
+    "FGF2",
+    "HLA-DRB1",
+    "HMGCR",
+    "HSPD1",
+    "IFNL3",
+    "IL2RA",
+    "ITGAM",
+    "LEPR",
+    "LIPC",
+    "MTHFR",
+    "MYLIP",
+    "NFE2L2",
+    "NOS1",
+    "NOS3",
+    "NR1I2",
+    "PIK3CG",
+    "PLAT",
+    "POR",
+    "PPARD",
+    "PRDM1",
+    "PRDM16",
+    "RYR1",
+    "SLCO1B1",
+    "SOAT1",
+    "TFPI",
+    "TGM2",
+    "TNF",
+    "UGT1A1",
+    "UGT1A10",
+    "UGT1A3",
+    "UGT1A4",
+    "UGT1A5",
+    "UGT1A6",
+    "UGT1A7",
+    "UGT1A8",
+    "UGT1A9"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.038,
+   "direction_coverage_analysis": 0.038,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "CYP2C19": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "NFE2L2": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "AGTR1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ],
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "UGT1A8": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP3A7": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "UGT1A7": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "UGT1A5": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "TNF": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "PRDM1": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "HMGCR": [
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "PharmGKB",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ]
+    ],
+    "UGT1A6": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "UGT1A3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "POR": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "IFNL3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "HLA-DRB1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "PRDM16": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "APOA5": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ACE": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "NR1I2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "LEPR": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "NOS3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "UGT1A10": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "DRD3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "MTHFR": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "MYLIP": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ABCA1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "UGT1A4": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "BDKRB2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "UGT1A1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "UGT1A9": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "RYR1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CACNA1S": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "PLAT": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "BGLAP": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "APOB": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "PIK3CG": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "FGF2": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "LIPC": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "SOAT1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "IL2RA": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "NOS1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "PPARD": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "TFPI": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "ABCB1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "FAS": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "ITGAM": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CD40LG": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CYP3A4": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "HSPD1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CXCL10": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "SLCO1B1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "TGM2": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "rosuvastatin": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "ROSUVASTATIN",
+    "ROSUVASTATIN CALCIUM"
+   ],
+   "dgidb_rows": 28,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "ROSUVASTATIN"
+   ],
+   "n_targets_mapped": 23,
+   "n_targets_in_lcc700": 23,
+   "targets_in_lcc700": [
+    "ABCA1",
+    "ABCB11",
+    "ABCC2",
+    "APOA5",
+    "CACNA1S",
+    "CETP",
+    "CRP",
+    "CYP3A4",
+    "FMO3",
+    "FOXA3",
+    "HLA-DRB1",
+    "HMGCR",
+    "HNF1A",
+    "HNF4A",
+    "KIF6",
+    "LDLR",
+    "LPA",
+    "PRDM1",
+    "RXRA",
+    "SCAP",
+    "SLC10A1",
+    "SLCO1B1",
+    "USP24"
+   ],
+   "unmapped_gene_strings": [
+    "CYP3A"
+   ],
+   "direction_coverage_audit": 0.087,
+   "direction_coverage_analysis": 0.087,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "SLCO1B1": [
+     [
+      "FDA",
+      "NULL"
+     ]
+    ],
+    "ABCA1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CETP": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "PRDM1": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "LDLR": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ABCB11": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "HNF1A": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "KIF6": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "SCAP": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "HLA-DRB1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CRP": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "HMGCR": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "PharmGKB",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ]
+    ],
+    "LPA": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CACNA1S": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "FMO3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "FOXA3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "HNF4A": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "SLC10A1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ABCC2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP3A4": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "APOA5": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "RXRA": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "USP24": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "sacubitril/valsartan": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "SACUBITRIL",
+    "SACUBITRILAT",
+    "SACUBITRIL/VALSARTAN",
+    "VALSARTAN"
+   ],
+   "dgidb_rows": 10,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "SACUBITRIL",
+    "SACUBITRIL/VALSARTAN",
+    "SACUBITRILAT",
+    "VALSARTAN"
+   ],
+   "n_targets_mapped": 5,
+   "n_targets_in_lcc700": 5,
+   "targets_in_lcc700": [
+    "ACADM",
+    "AGTR1",
+    "DAP",
+    "MME",
+    "SLCO1B1"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.8,
+   "direction_coverage_analysis": 0.8,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "MME": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ]
+    ],
+    "AGTR1": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "ACADM": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ],
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "SLCO1B1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "DAP": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ]
+   }
+  },
+  "dapagliflozin": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "DAPAGLIFLOZIN",
+    "DAPAGLIFLOZIN PROPANEDIOL",
+    "DAPAGLIFLOZIN PROPYLENE GLYCOL"
+   ],
+   "dgidb_rows": 6,
+   "base_name_in_dgidb": false,
+   "spellings_supplying_rows": [
+    "DAPAGLIFLOZIN PROPANEDIOL",
+    "DAPAGLIFLOZIN PROPYLENE GLYCOL"
+   ],
+   "n_targets_mapped": 4,
+   "n_targets_in_lcc700": 4,
+   "targets_in_lcc700": [
+    "CD3D",
+    "CD3E",
+    "SLC5A2",
+    "SLC5A4"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.75,
+   "direction_coverage_analysis": 0.75,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "SLC5A2": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ]
+    ],
+    "CD3E": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "CD3D": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "SLC5A4": [
+     [
+      "TTD",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "empagliflozin": {
+   "role": "protectants",
+   "accepted_spellings": [
+    "EMPAGLIFLOZIN"
+   ],
+   "dgidb_rows": 5,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "EMPAGLIFLOZIN"
+   ],
+   "n_targets_mapped": 4,
+   "n_targets_in_lcc700": 4,
+   "targets_in_lcc700": [
+    "CD3D",
+    "CD3E",
+    "SLC5A2",
+    "SLC5A4"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.75,
+   "direction_coverage_analysis": 0.75,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "CD3E": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "SLC5A4": [
+     [
+      "TTD",
+      "NULL"
+     ]
+    ],
+    "SLC5A2": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "CD3D": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ]
+   }
+  },
+  "loratadine": {
+   "role": "negative_controls",
+   "accepted_spellings": [
+    "LORATADINE"
+   ],
+   "dgidb_rows": 22,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "LORATADINE"
+   ],
+   "n_targets_mapped": 18,
+   "n_targets_in_lcc700": 16,
+   "targets_in_lcc700": [
+    "AR",
+    "CCL17",
+    "CD28",
+    "CYP2C19",
+    "CYP2C9",
+    "CYP2D6",
+    "CYP3A5",
+    "GMNN",
+    "HIF1A",
+    "HRH1",
+    "KCNA5",
+    "MAPK1",
+    "MPO",
+    "NPSR1",
+    "TAC1",
+    "TSHR"
+   ],
+   "unmapped_gene_strings": [
+    "ATP5BL2"
+   ],
+   "direction_coverage_audit": 0.125,
+   "direction_coverage_analysis": 0.125,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "HIF1A": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "MAPK1": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP2C19": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "NPSR1": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "TSHR": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP3A5": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP2D6": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "AR": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP2C9": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "GMNN": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CCL17": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "HRH1": [
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "TAC1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "KCNA5": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "MPO": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CD28": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ]
+   }
+  },
+  "omeprazole": {
+   "role": "negative_controls",
+   "accepted_spellings": [
+    "OMEPRAZOLE",
+    "OMEPRAZOLE SODIUM",
+    "OMEPRAZOLE MAGNESIUM"
+   ],
+   "dgidb_rows": 48,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "OMEPRAZOLE",
+    "OMEPRAZOLE MAGNESIUM"
+   ],
+   "n_targets_mapped": 35,
+   "n_targets_in_lcc700": 32,
+   "targets_in_lcc700": [
+    "ABCB1",
+    "AHR",
+    "ATP4A",
+    "ATP4B",
+    "BAZ2B",
+    "BUB1",
+    "CBX1",
+    "CSF2",
+    "CXCL8",
+    "CYP1A2",
+    "CYP2C19",
+    "CYP2C9",
+    "CYP2D6",
+    "CYP3A4",
+    "CYP3A5",
+    "EHMT2",
+    "G6PD",
+    "GSTP1",
+    "HDC",
+    "HEXB",
+    "HPGD",
+    "HSPB1",
+    "KDM4A",
+    "MAPT",
+    "NFE2L2",
+    "NR1I2",
+    "PLK1",
+    "SLC22A6",
+    "SLC22A8",
+    "TAC1",
+    "TNF",
+    "VIP"
+   ],
+   "unmapped_gene_strings": [
+    "CATHL1L",
+    "CYP3A",
+    "NULL"
+   ],
+   "direction_coverage_audit": 0.094,
+   "direction_coverage_analysis": 0.094,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "EHMT2": [
+     [
+      "DTC",
+      "NULL"
+     ],
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "HSPB1": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "ATP4A": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ]
+    ],
+    "KDM4A": [
+     [
+      "DTC",
+      "NULL"
+     ],
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "ATP4B": [
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "CYP2D6": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "BAZ2B": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "ABCB1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "HEXB": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "TNF": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CSF2": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "G6PD": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "HDC": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "VIP": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CXCL8": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "TAC1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "GSTP1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "MAPT": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP1A2": [
+     [
+      "DTC",
+      "NULL"
+     ],
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "NFE2L2": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP2C19": [
+     [
+      "FDA",
+      "NULL"
+     ],
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "BUB1": [
+     [
+      "GuideToPharmacology",
+      "activator"
+     ]
+    ],
+    "PLK1": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "SLC22A6": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP3A5": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP3A4": [
+     [
+      "DTC",
+      "NULL"
+     ],
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "NR1I2": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP2C9": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CBX1": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "SLC22A8": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "HPGD": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "AHR": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "levothyroxine": {
+   "role": "negative_controls",
+   "accepted_spellings": [
+    "LEVOTHYROXINE",
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "dgidb_rows": 24,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "LEVOTHYROXINE"
+   ],
+   "n_targets_mapped": 16,
+   "n_targets_in_lcc700": 16,
+   "targets_in_lcc700": [
+    "AHR",
+    "F9",
+    "IL4",
+    "IRS4",
+    "NFE2L2",
+    "NKX2-5",
+    "NOX3",
+    "PAX8",
+    "PPARG",
+    "SERPINE1",
+    "SLCO1B1",
+    "TBL1X",
+    "THBD",
+    "THRA",
+    "THRB",
+    "TSHB"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.188,
+   "direction_coverage_analysis": 0.188,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "AHR": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "THRA": [
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "agonist"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ]
+    ],
+    "IL4": [
+     [
+      "GuideToPharmacology",
+      "agonist"
+     ]
+    ],
+    "THRB": [
+     [
+      "GuideToPharmacology",
+      "agonist"
+     ],
+     [
+      "DTC",
+      "NULL"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "agonist"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ]
+    ],
+    "F9": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "THBD": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "TSHB": [
+     [
+      "NCI",
+      "NULL"
+     ],
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "SERPINE1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "IRS4": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "NKX2-5": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "SLCO1B1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "PAX8": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "NOX3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "TBL1X": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "PPARG": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "NFE2L2": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "montelukast": {
+   "role": "negative_controls",
+   "accepted_spellings": [
+    "MONTELUKAST",
+    "MONTELUKAST SODIUM"
+   ],
+   "dgidb_rows": 26,
+   "base_name_in_dgidb": false,
+   "spellings_supplying_rows": [
+    "MONTELUKAST SODIUM"
+   ],
+   "n_targets_mapped": 22,
+   "n_targets_in_lcc700": 22,
+   "targets_in_lcc700": [
+    "ABCC1",
+    "ABCC9",
+    "ALOX5",
+    "AMHR2",
+    "CA10",
+    "CYP1A2",
+    "CYP2C19",
+    "CYP2C8",
+    "CYP2C9",
+    "CYP2D6",
+    "CYP3A4",
+    "CYP3A5",
+    "CYSLTR1",
+    "GALNT17",
+    "KDM4A",
+    "LTA4H",
+    "LTC4S",
+    "MLLT3",
+    "POLH",
+    "POLI",
+    "POLK",
+    "UGT1A3"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.091,
+   "direction_coverage_analysis": 0.091,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "POLH": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "POLI": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "KDM4A": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYSLTR1": [
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ],
+     [
+      "PharmGKB",
+      "NULL"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ]
+    ],
+    "POLK": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "AMHR2": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "ALOX5": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "UGT1A3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP2C9": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CA10": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "LTA4H": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ABCC1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "LTC4S": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP3A5": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ABCC9": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP2C19": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP3A4": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP2C8": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP2D6": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "GALNT17": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "MLLT3": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "CYP1A2": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "ranitidine": {
+   "role": "negative_controls",
+   "accepted_spellings": [
+    "RANITIDINE",
+    "RANITIDINE HYDROCHLORIDE"
+   ],
+   "dgidb_rows": 20,
+   "base_name_in_dgidb": false,
+   "spellings_supplying_rows": [
+    "RANITIDINE HYDROCHLORIDE"
+   ],
+   "n_targets_mapped": 16,
+   "n_targets_in_lcc700": 15,
+   "targets_in_lcc700": [
+    "ABCB1",
+    "CALCA",
+    "CYP1A2",
+    "CYP2C19",
+    "CYP2C9",
+    "CYP2D6",
+    "CYP3A4",
+    "EHMT2",
+    "F8",
+    "GRP",
+    "HRH2",
+    "HSPA4",
+    "PLA2G1B",
+    "PTH",
+    "SLC22A1"
+   ],
+   "unmapped_gene_strings": [],
+   "direction_coverage_audit": 0.067,
+   "direction_coverage_analysis": 0.067,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "PLA2G1B": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "F8": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CYP2D6": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "EHMT2": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP1A2": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "HRH2": [
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ]
+    ],
+    "HSPA4": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CYP2C9": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "PTH": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CYP3A4": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CALCA": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "SLC22A1": [
+     [
+      "PharmGKB",
+      "NULL"
+     ]
+    ],
+    "ABCB1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "GRP": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "CYP2C19": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ]
+   }
+  },
+  "finasteride": {
+   "role": "negative_controls",
+   "accepted_spellings": [
+    "FINASTERIDE"
+   ],
+   "dgidb_rows": 18,
+   "base_name_in_dgidb": true,
+   "spellings_supplying_rows": [
+    "FINASTERIDE"
+   ],
+   "n_targets_mapped": 14,
+   "n_targets_in_lcc700": 14,
+   "targets_in_lcc700": [
+    "AKR1D1",
+    "AR",
+    "CFLAR",
+    "CYP1A2",
+    "CYP2C19",
+    "CYP2C9",
+    "CYP2D6",
+    "CYP3A4",
+    "FGFR1",
+    "GBP1",
+    "NFE2L2",
+    "SRD5A1",
+    "SRD5A2",
+    "TGM2"
+   ],
+   "unmapped_gene_strings": [
+    "NULL"
+   ],
+   "direction_coverage_audit": 0.143,
+   "direction_coverage_analysis": 0.143,
+   "agrees_with_analysis": true,
+   "per_target_provenance": {
+    "CYP3A4": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "SRD5A2": [
+     [
+      "TTD",
+      "NULL"
+     ],
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "ChEMBL",
+      "inhibitor"
+     ]
+    ],
+    "GBP1": [
+     [
+      "GuideToPharmacology",
+      "inhibitor"
+     ]
+    ],
+    "AKR1D1": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ]
+    ],
+    "SRD5A1": [
+     [
+      "TdgClinicalTrial",
+      "NULL"
+     ],
+     [
+      "TEND",
+      "NULL"
+     ]
+    ],
+    "CYP2C9": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CFLAR": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "FGFR1": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "TGM2": [
+     [
+      "NCI",
+      "NULL"
+     ]
+    ],
+    "NFE2L2": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP2D6": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP2C19": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "CYP1A2": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ],
+    "AR": [
+     [
+      "DTC",
+      "NULL"
+     ]
+    ]
+   }
+  }
+ }
+}

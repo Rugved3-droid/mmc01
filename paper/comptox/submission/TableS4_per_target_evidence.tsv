@@ -1,0 +1,430 @@
+agent	role	target_symbol	dgidb_source_database	dgidb_interaction_type	direction_stated
+dexrazoxane	cardioprotectant	CP	NCI	NULL	no
+dexrazoxane	cardioprotectant	DPYS	NCI	NULL	no
+dexrazoxane	cardioprotectant	MAPK8	NCI	NULL	no
+dexrazoxane	cardioprotectant	MAPK8	NCI	NULL	no
+dexrazoxane	cardioprotectant	TOP2A	NCI	NULL	no
+dexrazoxane	cardioprotectant	TOP2A	ChEMBL	inhibitor	yes
+dexrazoxane	cardioprotectant	TOP2A	TTD	NULL	no
+dexrazoxane	cardioprotectant	TOP2B	ChEMBL	inhibitor	yes
+dexrazoxane	cardioprotectant	TOP2B	TTD	NULL	no
+enalapril	cardioprotectant	ACE	NCI	NULL	no
+enalapril	cardioprotectant	ACE	TTD	NULL	no
+enalapril	cardioprotectant	ACE	TTD	NULL	no
+enalapril	cardioprotectant	ACE	ChEMBL	inhibitor	yes
+enalapril	cardioprotectant	ACE	TdgClinicalTrial	NULL	no
+enalapril	cardioprotectant	ACE	ChEMBL	inhibitor	yes
+enalapril	cardioprotectant	ACE	TEND	NULL	no
+enalapril	cardioprotectant	ACE	PharmGKB	NULL	no
+enalapril	cardioprotectant	ADRB2	PharmGKB	NULL	no
+enalapril	cardioprotectant	AGT	NCI	NULL	no
+enalapril	cardioprotectant	APEX1	DTC	NULL	no
+enalapril	cardioprotectant	BDKRB2	PharmGKB	NULL	no
+enalapril	cardioprotectant	CCN2	NCI	NULL	no
+enalapril	cardioprotectant	CYP3A4	PharmGKB	NULL	no
+enalapril	cardioprotectant	DAPK3	GuideToPharmacology	inhibitor	yes
+enalapril	cardioprotectant	DAPK3	GuideToPharmacology	inhibitor	yes
+enalapril	cardioprotectant	DPP4	NCI	NULL	no
+enalapril	cardioprotectant	DSP	NCI	NULL	no
+enalapril	cardioprotectant	GSR	NCI	NULL	no
+enalapril	cardioprotectant	HSPA4	NCI	NULL	no
+enalapril	cardioprotectant	KDM4A	DTC	NULL	no
+enalapril	cardioprotectant	MAPK8	NCI	NULL	no
+enalapril	cardioprotectant	NOS1	NCI	NULL	no
+enalapril	cardioprotectant	PCGF3	PharmGKB	NULL	no
+enalapril	cardioprotectant	PDE5A	NCI	NULL	no
+enalapril	cardioprotectant	PNPT1	PharmGKB	NULL	no
+enalapril	cardioprotectant	TP53	NCI	NULL	no
+lisinopril	cardioprotectant	ACE	TdgClinicalTrial	NULL	no
+lisinopril	cardioprotectant	ACE	TEND	NULL	no
+lisinopril	cardioprotectant	ACE	ChEMBL	inhibitor	yes
+lisinopril	cardioprotectant	ACE	TTD	NULL	no
+lisinopril	cardioprotectant	ACE2	TdgClinicalTrial	NULL	no
+lisinopril	cardioprotectant	AGT	PharmGKB	NULL	no
+lisinopril	cardioprotectant	BDKRB2	PharmGKB	NULL	no
+lisinopril	cardioprotectant	DAPK3	GuideToPharmacology	inhibitor	yes
+lisinopril	cardioprotectant	EHMT2	DTC	NULL	no
+lisinopril	cardioprotectant	MMP3	PharmGKB	NULL	no
+lisinopril	cardioprotectant	SHBG	NCI	NULL	no
+lisinopril	cardioprotectant	VIP	NCI	NULL	no
+candesartan	cardioprotectant	ACADM	GuideToPharmacology	inhibitor	yes
+candesartan	cardioprotectant	ACADM	GuideToPharmacology	inhibitor	yes
+candesartan	cardioprotectant	AGTR1	ChEMBL	inhibitor	yes
+candesartan	cardioprotectant	AGTR1	TTD	NULL	no
+candesartan	cardioprotectant	AGTR1	ChEMBL	inhibitor	yes
+candesartan	cardioprotectant	AGTR1	TdgClinicalTrial	NULL	no
+candesartan	cardioprotectant	AGTR1	TEND	NULL	no
+candesartan	cardioprotectant	AR	DTC	NULL	no
+candesartan	cardioprotectant	CYP11B2	PharmGKB	NULL	no
+candesartan	cardioprotectant	CYP3A4	DTC	NULL	no
+candesartan	cardioprotectant	DOT1L	PharmGKB	NULL	no
+candesartan	cardioprotectant	EDN1	NCI	NULL	no
+candesartan	cardioprotectant	GPR83	PharmGKB	NULL	no
+candesartan	cardioprotectant	KAT2A	DTC	NULL	no
+candesartan	cardioprotectant	KCNK3	PharmGKB	NULL	no
+candesartan	cardioprotectant	PLEKHJ1	PharmGKB	NULL	no
+candesartan	cardioprotectant	SH2B3	PharmGKB	NULL	no
+candesartan	cardioprotectant	SULT1C3	PharmGKB	NULL	no
+candesartan	cardioprotectant	USP1	DTC	NULL	no
+valsartan	cardioprotectant	ACADM	GuideToPharmacology	inhibitor	yes
+valsartan	cardioprotectant	ACADM	GuideToPharmacology	inhibitor	yes
+valsartan	cardioprotectant	AGTR1	TdgClinicalTrial	NULL	no
+valsartan	cardioprotectant	AGTR1	TEND	NULL	no
+valsartan	cardioprotectant	AGTR1	TTD	NULL	no
+valsartan	cardioprotectant	AGTR1	ChEMBL	inhibitor	yes
+valsartan	cardioprotectant	SLCO1B1	PharmGKB	NULL	no
+carvedilol	cardioprotectant	ABCB1	PharmGKB	NULL	no
+carvedilol	cardioprotectant	ABCB7	GuideToPharmacology	inhibitor	yes
+carvedilol	cardioprotectant	ABO	GuideToPharmacology	inhibitor	yes
+carvedilol	cardioprotectant	ABR	GuideToPharmacology	inhibitor	yes
+carvedilol	cardioprotectant	ACAA1	GuideToPharmacology	inhibitor	yes
+carvedilol	cardioprotectant	ADRA1A	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRA1A	TdgClinicalTrial	NULL	no
+carvedilol	cardioprotectant	ADRA1A	TEND	NULL	no
+carvedilol	cardioprotectant	ADRA1A	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRA1B	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRA1B	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRA1D	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRA1D	TTD	NULL	no
+carvedilol	cardioprotectant	ADRA1D	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRB1	TdgClinicalTrial	NULL	no
+carvedilol	cardioprotectant	ADRB1	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRB1	TEND	NULL	no
+carvedilol	cardioprotectant	ADRB1	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRB2	TdgClinicalTrial	NULL	no
+carvedilol	cardioprotectant	ADRB2	TEND	NULL	no
+carvedilol	cardioprotectant	ADRB2	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRB2	NCI	NULL	no
+carvedilol	cardioprotectant	ADRB2	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRB3	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	ADRB3	ChEMBL	inhibitor	yes
+carvedilol	cardioprotectant	BAX	NCI	NULL	no
+carvedilol	cardioprotectant	BAZ2B	DTC	NULL	no
+carvedilol	cardioprotectant	CYP1A2	NCI	NULL	no
+carvedilol	cardioprotectant	CYP2D6	FDA	NULL	no
+carvedilol	cardioprotectant	DRD1	DTC	NULL	no
+carvedilol	cardioprotectant	GJA1	NCI	NULL	no
+carvedilol	cardioprotectant	GSR	NCI	NULL	no
+carvedilol	cardioprotectant	LEP	NCI	NULL	no
+carvedilol	cardioprotectant	NOS1	NCI	NULL	no
+carvedilol	cardioprotectant	PPARA	PharmGKB	NULL	no
+carvedilol	cardioprotectant	RYR2	GuideToPharmacology	inhibitor	yes
+carvedilol	cardioprotectant	SLCO1B1	PharmGKB	NULL	no
+carvedilol	cardioprotectant	UGT2B7	PharmGKB	NULL	no
+carvedilol	cardioprotectant	XDH	NCI	NULL	no
+metoprolol	cardioprotectant	ABO	GuideToPharmacology	inhibitor	yes
+metoprolol	cardioprotectant	ABR	GuideToPharmacology	inhibitor	yes
+metoprolol	cardioprotectant	ACE	PharmGKB	NULL	no
+metoprolol	cardioprotectant	ADRA1D	NCI	NULL	no
+metoprolol	cardioprotectant	ADRA2C	PharmGKB	NULL	no
+metoprolol	cardioprotectant	ADRB1	DTC	NULL	no
+metoprolol	cardioprotectant	ADRB1	TdgClinicalTrial	NULL	no
+metoprolol	cardioprotectant	ADRB1	TTD	NULL	no
+metoprolol	cardioprotectant	ADRB1	TEND	NULL	no
+metoprolol	cardioprotectant	ADRB1	ChEMBL	inhibitor	yes
+metoprolol	cardioprotectant	ADRB1	ChEMBL	inhibitor	yes
+metoprolol	cardioprotectant	ADRB1	ChEMBL	inhibitor	yes
+metoprolol	cardioprotectant	CYP2D6	FDA	NULL	no
+metoprolol	cardioprotectant	NPY1R	DTC	NULL	no
+metoprolol	cardioprotectant	OR10P1	PharmGKB	NULL	no
+metoprolol	cardioprotectant	PPARA	PharmGKB	NULL	no
+metoprolol	cardioprotectant	SLC25A31	PharmGKB	NULL	no
+metoprolol	cardioprotectant	SLC4A1	PharmGKB	NULL	no
+metoprolol	cardioprotectant	SNX9	PharmGKB	NULL	no
+nebivolol	cardioprotectant	ABO	GuideToPharmacology	inhibitor	yes
+nebivolol	cardioprotectant	ABR	GuideToPharmacology	inhibitor	yes
+nebivolol	cardioprotectant	ACAA1	GuideToPharmacology	inhibitor	yes
+nebivolol	cardioprotectant	ADRB1	TEND	NULL	no
+nebivolol	cardioprotectant	ADRB1	ChEMBL	inhibitor	yes
+nebivolol	cardioprotectant	ADRB1	TTD	NULL	no
+nebivolol	cardioprotectant	ADRB1	TdgClinicalTrial	NULL	no
+nebivolol	cardioprotectant	ADRB2	ChEMBL	inhibitor	yes
+nebivolol	cardioprotectant	CYP2D6	PharmGKB	NULL	no
+nebivolol	cardioprotectant	CYP2D6	FDA	NULL	no
+bisoprolol	cardioprotectant	ABO	GuideToPharmacology	inhibitor	yes
+bisoprolol	cardioprotectant	ACY3	PharmGKB	NULL	no
+bisoprolol	cardioprotectant	ADRB1	TdgClinicalTrial	NULL	no
+bisoprolol	cardioprotectant	ADRB1	TTD	NULL	no
+bisoprolol	cardioprotectant	ADRB1	DTC	NULL	no
+bisoprolol	cardioprotectant	ADRB1	TEND	NULL	no
+bisoprolol	cardioprotectant	ADRB1	ChEMBL	inhibitor	yes
+bisoprolol	cardioprotectant	KCNH2	PharmGKB	NULL	no
+spironolactone	cardioprotectant	ABCB1	PharmGKB	NULL	no
+spironolactone	cardioprotectant	ABCB1	NCI	NULL	no
+spironolactone	cardioprotectant	ADD1	PharmGKB	NULL	no
+spironolactone	cardioprotectant	ADIPOQ	NCI	NULL	no
+spironolactone	cardioprotectant	AR	DTC	NULL	no
+spironolactone	cardioprotectant	CCN2	NCI	NULL	no
+spironolactone	cardioprotectant	CYP11B2	PharmGKB	NULL	no
+spironolactone	cardioprotectant	CYP1A1	NCI	NULL	no
+spironolactone	cardioprotectant	CYP1A2	NCI	NULL	no
+spironolactone	cardioprotectant	CYP1B1	NCI	NULL	no
+spironolactone	cardioprotectant	CYP7B1	NCI	NULL	no
+spironolactone	cardioprotectant	NOS3	PharmGKB	NULL	no
+spironolactone	cardioprotectant	NR1I2	PharmGKB	NULL	no
+spironolactone	cardioprotectant	NR3C2	ChEMBL	inhibitor	yes
+spironolactone	cardioprotectant	NR3C2	TTD	NULL	no
+spironolactone	cardioprotectant	NR3C2	TEND	NULL	no
+spironolactone	cardioprotectant	NR3C2	GuideToPharmacology	inhibitor	yes
+spironolactone	cardioprotectant	NR3C2	TdgClinicalTrial	NULL	no
+spironolactone	cardioprotectant	PPARG	DTC	NULL	no
+spironolactone	cardioprotectant	THRB	DTC	NULL	no
+spironolactone	cardioprotectant	TNF	NCI	NULL	no
+eplerenone	cardioprotectant	ATP1A1	PharmGKB	NULL	no
+eplerenone	cardioprotectant	NR3C2	TTD	NULL	no
+eplerenone	cardioprotectant	NR3C2	ChEMBL	inhibitor	yes
+eplerenone	cardioprotectant	NR3C2	TdgClinicalTrial	NULL	no
+eplerenone	cardioprotectant	NR3C2	TEND	NULL	no
+eplerenone	cardioprotectant	NR3C2	GuideToPharmacology	inhibitor	yes
+atorvastatin	cardioprotectant	ABCA1	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	ABCB1	NCI	NULL	no
+atorvastatin	cardioprotectant	ACE	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	AGTR1	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	AGTR1	NCI	NULL	no
+atorvastatin	cardioprotectant	APOA5	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	APOB	NCI	NULL	no
+atorvastatin	cardioprotectant	BDKRB2	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	BGLAP	NCI	NULL	no
+atorvastatin	cardioprotectant	CACNA1S	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	CD40LG	NCI	NULL	no
+atorvastatin	cardioprotectant	CXCL10	NCI	NULL	no
+atorvastatin	cardioprotectant	CYP2C19	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	CYP3A4	NCI	NULL	no
+atorvastatin	cardioprotectant	CYP3A7	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	DRD3	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	FAS	NCI	NULL	no
+atorvastatin	cardioprotectant	FGF2	NCI	NULL	no
+atorvastatin	cardioprotectant	HLA-DRB1	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	HMGCR	TTD	NULL	no
+atorvastatin	cardioprotectant	HMGCR	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	HMGCR	ChEMBL	inhibitor	yes
+atorvastatin	cardioprotectant	HMGCR	TdgClinicalTrial	NULL	no
+atorvastatin	cardioprotectant	HMGCR	TEND	NULL	no
+atorvastatin	cardioprotectant	HSPD1	NCI	NULL	no
+atorvastatin	cardioprotectant	IFNL3	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	IL2RA	NCI	NULL	no
+atorvastatin	cardioprotectant	ITGAM	NCI	NULL	no
+atorvastatin	cardioprotectant	LEPR	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	LIPC	NCI	NULL	no
+atorvastatin	cardioprotectant	MTHFR	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	MYLIP	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	NFE2L2	DTC	NULL	no
+atorvastatin	cardioprotectant	NOS1	NCI	NULL	no
+atorvastatin	cardioprotectant	NOS3	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	NR1I2	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	PIK3CG	NCI	NULL	no
+atorvastatin	cardioprotectant	PLAT	NCI	NULL	no
+atorvastatin	cardioprotectant	POR	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	PPARD	NCI	NULL	no
+atorvastatin	cardioprotectant	PRDM1	GuideToPharmacology	inhibitor	yes
+atorvastatin	cardioprotectant	PRDM16	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	RYR1	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	SLCO1B1	NCI	NULL	no
+atorvastatin	cardioprotectant	SOAT1	NCI	NULL	no
+atorvastatin	cardioprotectant	TFPI	NCI	NULL	no
+atorvastatin	cardioprotectant	TGM2	NCI	NULL	no
+atorvastatin	cardioprotectant	TNF	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	UGT1A1	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	UGT1A10	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	UGT1A3	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	UGT1A4	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	UGT1A5	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	UGT1A6	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	UGT1A7	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	UGT1A8	PharmGKB	NULL	no
+atorvastatin	cardioprotectant	UGT1A9	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	ABCA1	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	ABCB11	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	ABCC2	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	APOA5	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	CACNA1S	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	CETP	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	CRP	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	CYP3A4	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	FMO3	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	FOXA3	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	HLA-DRB1	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	HMGCR	ChEMBL	inhibitor	yes
+rosuvastatin	cardioprotectant	HMGCR	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	HMGCR	TEND	NULL	no
+rosuvastatin	cardioprotectant	HMGCR	TdgClinicalTrial	NULL	no
+rosuvastatin	cardioprotectant	HMGCR	TTD	NULL	no
+rosuvastatin	cardioprotectant	HNF1A	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	HNF4A	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	KIF6	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	LDLR	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	LPA	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	PRDM1	GuideToPharmacology	inhibitor	yes
+rosuvastatin	cardioprotectant	RXRA	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	SCAP	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	SLC10A1	PharmGKB	NULL	no
+rosuvastatin	cardioprotectant	SLCO1B1	FDA	NULL	no
+rosuvastatin	cardioprotectant	USP24	PharmGKB	NULL	no
+sacubitril/valsartan	cardioprotectant	ACADM	GuideToPharmacology	inhibitor	yes
+sacubitril/valsartan	cardioprotectant	ACADM	GuideToPharmacology	inhibitor	yes
+sacubitril/valsartan	cardioprotectant	AGTR1	TdgClinicalTrial	NULL	no
+sacubitril/valsartan	cardioprotectant	AGTR1	TEND	NULL	no
+sacubitril/valsartan	cardioprotectant	AGTR1	TTD	NULL	no
+sacubitril/valsartan	cardioprotectant	AGTR1	ChEMBL	inhibitor	yes
+sacubitril/valsartan	cardioprotectant	DAP	GuideToPharmacology	inhibitor	yes
+sacubitril/valsartan	cardioprotectant	MME	ChEMBL	inhibitor	yes
+sacubitril/valsartan	cardioprotectant	MME	TTD	NULL	no
+sacubitril/valsartan	cardioprotectant	SLCO1B1	PharmGKB	NULL	no
+dapagliflozin	cardioprotectant	CD3D	GuideToPharmacology	inhibitor	yes
+dapagliflozin	cardioprotectant	CD3E	GuideToPharmacology	inhibitor	yes
+dapagliflozin	cardioprotectant	SLC5A2	ChEMBL	inhibitor	yes
+dapagliflozin	cardioprotectant	SLC5A2	ChEMBL	inhibitor	yes
+dapagliflozin	cardioprotectant	SLC5A2	TdgClinicalTrial	NULL	no
+dapagliflozin	cardioprotectant	SLC5A4	TTD	NULL	no
+empagliflozin	cardioprotectant	CD3D	GuideToPharmacology	inhibitor	yes
+empagliflozin	cardioprotectant	CD3E	GuideToPharmacology	inhibitor	yes
+empagliflozin	cardioprotectant	SLC5A2	TdgClinicalTrial	NULL	no
+empagliflozin	cardioprotectant	SLC5A2	ChEMBL	inhibitor	yes
+empagliflozin	cardioprotectant	SLC5A4	TTD	NULL	no
+loratadine	negative control	AR	DTC	NULL	no
+loratadine	negative control	CCL17	NCI	NULL	no
+loratadine	negative control	CD28	GuideToPharmacology	inhibitor	yes
+loratadine	negative control	CYP2C19	DTC	NULL	no
+loratadine	negative control	CYP2C9	DTC	NULL	no
+loratadine	negative control	CYP2D6	DTC	NULL	no
+loratadine	negative control	CYP3A5	PharmGKB	NULL	no
+loratadine	negative control	GMNN	DTC	NULL	no
+loratadine	negative control	HIF1A	DTC	NULL	no
+loratadine	negative control	HRH1	TEND	NULL	no
+loratadine	negative control	HRH1	TdgClinicalTrial	NULL	no
+loratadine	negative control	HRH1	TTD	NULL	no
+loratadine	negative control	HRH1	ChEMBL	inhibitor	yes
+loratadine	negative control	KCNA5	NCI	NULL	no
+loratadine	negative control	MAPK1	DTC	NULL	no
+loratadine	negative control	MPO	NCI	NULL	no
+loratadine	negative control	NPSR1	DTC	NULL	no
+loratadine	negative control	TAC1	NCI	NULL	no
+loratadine	negative control	TSHR	DTC	NULL	no
+omeprazole	negative control	ABCB1	PharmGKB	NULL	no
+omeprazole	negative control	AHR	PharmGKB	NULL	no
+omeprazole	negative control	ATP4A	TdgClinicalTrial	NULL	no
+omeprazole	negative control	ATP4A	ChEMBL	inhibitor	yes
+omeprazole	negative control	ATP4A	TEND	NULL	no
+omeprazole	negative control	ATP4A	ChEMBL	inhibitor	yes
+omeprazole	negative control	ATP4A	TdgClinicalTrial	NULL	no
+omeprazole	negative control	ATP4B	ChEMBL	inhibitor	yes
+omeprazole	negative control	ATP4B	ChEMBL	inhibitor	yes
+omeprazole	negative control	BAZ2B	DTC	NULL	no
+omeprazole	negative control	BUB1	GuideToPharmacology	activator	yes
+omeprazole	negative control	CBX1	DTC	NULL	no
+omeprazole	negative control	CSF2	NCI	NULL	no
+omeprazole	negative control	CXCL8	NCI	NULL	no
+omeprazole	negative control	CYP1A2	DTC	NULL	no
+omeprazole	negative control	CYP1A2	PharmGKB	NULL	no
+omeprazole	negative control	CYP2C19	FDA	NULL	no
+omeprazole	negative control	CYP2C19	DTC	NULL	no
+omeprazole	negative control	CYP2C9	DTC	NULL	no
+omeprazole	negative control	CYP2D6	DTC	NULL	no
+omeprazole	negative control	CYP3A4	DTC	NULL	no
+omeprazole	negative control	CYP3A4	PharmGKB	NULL	no
+omeprazole	negative control	CYP3A5	PharmGKB	NULL	no
+omeprazole	negative control	EHMT2	DTC	NULL	no
+omeprazole	negative control	EHMT2	DTC	NULL	no
+omeprazole	negative control	G6PD	NCI	NULL	no
+omeprazole	negative control	GSTP1	NCI	NULL	no
+omeprazole	negative control	HDC	NCI	NULL	no
+omeprazole	negative control	HEXB	NCI	NULL	no
+omeprazole	negative control	HPGD	DTC	NULL	no
+omeprazole	negative control	HSPB1	DTC	NULL	no
+omeprazole	negative control	KDM4A	DTC	NULL	no
+omeprazole	negative control	KDM4A	DTC	NULL	no
+omeprazole	negative control	MAPT	DTC	NULL	no
+omeprazole	negative control	NFE2L2	DTC	NULL	no
+omeprazole	negative control	NR1I2	PharmGKB	NULL	no
+omeprazole	negative control	PLK1	DTC	NULL	no
+omeprazole	negative control	SLC22A6	PharmGKB	NULL	no
+omeprazole	negative control	SLC22A8	PharmGKB	NULL	no
+omeprazole	negative control	TAC1	NCI	NULL	no
+omeprazole	negative control	TNF	NCI	NULL	no
+omeprazole	negative control	VIP	NCI	NULL	no
+levothyroxine	negative control	AHR	DTC	NULL	no
+levothyroxine	negative control	F9	NCI	NULL	no
+levothyroxine	negative control	IL4	GuideToPharmacology	agonist	yes
+levothyroxine	negative control	IRS4	PharmGKB	NULL	no
+levothyroxine	negative control	NFE2L2	DTC	NULL	no
+levothyroxine	negative control	NKX2-5	PharmGKB	NULL	no
+levothyroxine	negative control	NOX3	PharmGKB	NULL	no
+levothyroxine	negative control	PAX8	PharmGKB	NULL	no
+levothyroxine	negative control	PPARG	DTC	NULL	no
+levothyroxine	negative control	SERPINE1	NCI	NULL	no
+levothyroxine	negative control	SLCO1B1	PharmGKB	NULL	no
+levothyroxine	negative control	TBL1X	PharmGKB	NULL	no
+levothyroxine	negative control	THBD	NCI	NULL	no
+levothyroxine	negative control	THRA	TTD	NULL	no
+levothyroxine	negative control	THRA	TEND	NULL	no
+levothyroxine	negative control	THRA	ChEMBL	agonist	yes
+levothyroxine	negative control	THRA	TdgClinicalTrial	NULL	no
+levothyroxine	negative control	THRB	GuideToPharmacology	agonist	yes
+levothyroxine	negative control	THRB	DTC	NULL	no
+levothyroxine	negative control	THRB	TdgClinicalTrial	NULL	no
+levothyroxine	negative control	THRB	ChEMBL	agonist	yes
+levothyroxine	negative control	THRB	TEND	NULL	no
+levothyroxine	negative control	TSHB	NCI	NULL	no
+levothyroxine	negative control	TSHB	PharmGKB	NULL	no
+montelukast	negative control	ABCC1	PharmGKB	NULL	no
+montelukast	negative control	ABCC9	PharmGKB	NULL	no
+montelukast	negative control	ALOX5	PharmGKB	NULL	no
+montelukast	negative control	AMHR2	GuideToPharmacology	inhibitor	yes
+montelukast	negative control	CA10	PharmGKB	NULL	no
+montelukast	negative control	CYP1A2	DTC	NULL	no
+montelukast	negative control	CYP2C19	DTC	NULL	no
+montelukast	negative control	CYP2C8	PharmGKB	NULL	no
+montelukast	negative control	CYP2C9	DTC	NULL	no
+montelukast	negative control	CYP2D6	DTC	NULL	no
+montelukast	negative control	CYP3A4	DTC	NULL	no
+montelukast	negative control	CYP3A5	PharmGKB	NULL	no
+montelukast	negative control	CYSLTR1	TTD	NULL	no
+montelukast	negative control	CYSLTR1	ChEMBL	inhibitor	yes
+montelukast	negative control	CYSLTR1	TEND	NULL	no
+montelukast	negative control	CYSLTR1	PharmGKB	NULL	no
+montelukast	negative control	CYSLTR1	TdgClinicalTrial	NULL	no
+montelukast	negative control	GALNT17	PharmGKB	NULL	no
+montelukast	negative control	KDM4A	DTC	NULL	no
+montelukast	negative control	LTA4H	PharmGKB	NULL	no
+montelukast	negative control	LTC4S	PharmGKB	NULL	no
+montelukast	negative control	MLLT3	PharmGKB	NULL	no
+montelukast	negative control	POLH	DTC	NULL	no
+montelukast	negative control	POLI	DTC	NULL	no
+montelukast	negative control	POLK	DTC	NULL	no
+montelukast	negative control	UGT1A3	PharmGKB	NULL	no
+ranitidine	negative control	ABCB1	NCI	NULL	no
+ranitidine	negative control	CALCA	NCI	NULL	no
+ranitidine	negative control	CYP1A2	DTC	NULL	no
+ranitidine	negative control	CYP2C19	DTC	NULL	no
+ranitidine	negative control	CYP2C9	DTC	NULL	no
+ranitidine	negative control	CYP2D6	DTC	NULL	no
+ranitidine	negative control	CYP3A4	DTC	NULL	no
+ranitidine	negative control	EHMT2	DTC	NULL	no
+ranitidine	negative control	F8	NCI	NULL	no
+ranitidine	negative control	GRP	NCI	NULL	no
+ranitidine	negative control	HRH2	TTD	NULL	no
+ranitidine	negative control	HRH2	TdgClinicalTrial	NULL	no
+ranitidine	negative control	HRH2	ChEMBL	inhibitor	yes
+ranitidine	negative control	HRH2	ChEMBL	inhibitor	yes
+ranitidine	negative control	HRH2	TEND	NULL	no
+ranitidine	negative control	HSPA4	NCI	NULL	no
+ranitidine	negative control	PLA2G1B	NCI	NULL	no
+ranitidine	negative control	PTH	NCI	NULL	no
+ranitidine	negative control	SLC22A1	PharmGKB	NULL	no
+finasteride	negative control	AKR1D1	TdgClinicalTrial	NULL	no
+finasteride	negative control	AR	DTC	NULL	no
+finasteride	negative control	CFLAR	NCI	NULL	no
+finasteride	negative control	CYP1A2	DTC	NULL	no
+finasteride	negative control	CYP2C19	DTC	NULL	no
+finasteride	negative control	CYP2C9	DTC	NULL	no
+finasteride	negative control	CYP2D6	DTC	NULL	no
+finasteride	negative control	CYP3A4	DTC	NULL	no
+finasteride	negative control	FGFR1	NCI	NULL	no
+finasteride	negative control	GBP1	GuideToPharmacology	inhibitor	yes
+finasteride	negative control	NFE2L2	DTC	NULL	no
+finasteride	negative control	SRD5A1	TdgClinicalTrial	NULL	no
+finasteride	negative control	SRD5A1	TEND	NULL	no
+finasteride	negative control	SRD5A2	TTD	NULL	no
+finasteride	negative control	SRD5A2	TdgClinicalTrial	NULL	no
+finasteride	negative control	SRD5A2	ChEMBL	inhibitor	yes
+finasteride	negative control	TGM2	NCI	NULL	no

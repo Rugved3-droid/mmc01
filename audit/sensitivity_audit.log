@@ -1,0 +1,15 @@
+A  dexrazoxane    M1  all z=-2.6511  directional-only z=-3.361 (2/5 targets)
+A  levothyroxine  M2  all z=-2.645  directional-only z=-1.71 (3/16 targets)
+A  levothyroxine  M3  all z=-3.1253  directional-only z=-1.295 (3/16 targets)
+A  dexrazoxane    M2  all z=0.4561  directional-only z=0.308 (2/5 targets)
+A  dexrazoxane    M3  all z=0.2902  directional-only z=-0.32 (2/5 targets)
+A  dexrazoxane    M4  all z=0.2042  directional-only z=0.138 (2/5 targets)
+B  as_pre_registered                        FAIL         [('levothyroxine', 'M2'), ('levothyroxine', 'M3')]
+B  levothyroxine_removed                    PASS         []
+B  levothyroxine_replaced_by_finasteride    PASS         []
+C  dexrazoxane    M3 z=0.298  without PDGFRB z=0.095
+C  levothyroxine  M3 z=-3.037  without PDGFRB z=-2.97
+C  carvedilol     M3 z=-1.028  without PDGFRB z=-0.965
+C  valsartan      M3 z=-0.405  without PDGFRB z=-0.582
+
+wrote D:\mmc01\audit\sensitivity_audit.json

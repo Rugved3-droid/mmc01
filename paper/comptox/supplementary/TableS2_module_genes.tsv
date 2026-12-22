@@ -1,0 +1,79 @@
+module	mechanism	gene_symbol	naming_sources_declared	n_sources_declared	n_sources_confirmed_by_scanner	two_source_rule_confirmed	n_sources_confirmed_unambiguous_symbol_only	in_primary_lcc
+M1	anthracycline cardiomyopathy	ACSL4	S5;S6;S7	3	3	yes	3	yes
+M1	anthracycline cardiomyopathy	ATP2A2	S2;S5;S7	3	3	yes	3	yes
+M1	anthracycline cardiomyopathy	BCL2	S1;S7	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	BNIP3	S3;S4	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	BNIP3L	S3;S4	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	DNM1L	S3;S4;S7	3	3	yes	3	yes
+M1	anthracycline cardiomyopathy	FAS	S1;S2	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	FOXO1	S1;S3	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	FUNDC1	S3;S4	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	GATA4	S1;S2;S7	3	3	yes	3	yes
+M1	anthracycline cardiomyopathy	GPX4	S1;S5;S6;S7	4	4	yes	4	yes
+M1	anthracycline cardiomyopathy	HMOX1	S6;S7	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	IL6	S1;S2	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	MFN1	S3;S4	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	NCOA4	S5;S6	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	NLRP3	S1;S2;S6	3	3	yes	3	yes
+M1	anthracycline cardiomyopathy	NRF1	S3;S7	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	OPA1	S3;S7	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	PARP2	S1;S3	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	PPARGC1A	S1;S3;S4;S7	4	4	yes	4	yes
+M1	anthracycline cardiomyopathy	PPARGC1B	S3;S4	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	PRKN	S1;S3;S4;S7	4	4	yes	4	yes
+M1	anthracycline cardiomyopathy	SESN2	S3;S4	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	SIRT1	S1;S3	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	SIRT3	S3;S7	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	SLC40A1	S5;S6	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	SLC7A11	S5;S6	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	SLC8A1	S2;S5;S7	3	3	yes	3	yes
+M1	anthracycline cardiomyopathy	STAT3	S1;S3	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	TFAM	S3;S7	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	TFRC	S5;S6;S7	3	3	yes	3	yes
+M1	anthracycline cardiomyopathy	TLR4	S1;S2	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	TNF	S1;S2	2	2	yes	2	yes
+M1	anthracycline cardiomyopathy	TOP2B	S5;S7	2	2	yes	2	yes
+M2	anti-HER2 cardiac dysfunction	AKT1	S1;S10;S11;S12;S2;S4;S5;S6;S7;S8;S9	11	11	yes	11	yes
+M2	anti-HER2 cardiac dysfunction	BCL2L1	S12;S3;S9	3	3	yes	3	yes
+M2	anti-HER2 cardiac dysfunction	EGF	S11;S12;S5	3	3	yes	3	yes
+M2	anti-HER2 cardiac dysfunction	EGFR	S11;S12;S13;S2;S3;S5;S9	7	7	yes	7	yes
+M2	anti-HER2 cardiac dysfunction	ERBB2	S1;S10;S11;S12;S13;S2;S3;S4;S5;S6;S7;S8;S9	13	13	yes	13	yes
+M2	anti-HER2 cardiac dysfunction	ERBB3	S1;S10;S11;S12;S13;S2;S3;S4;S5;S9	10	10	yes	10	yes
+M2	anti-HER2 cardiac dysfunction	ERBB4	S11;S12;S13;S2;S3;S4;S5;S7;S9	9	9	yes	9	yes
+M2	anti-HER2 cardiac dysfunction	IGF1	S4;S5	2	2	yes	2	yes
+M2	anti-HER2 cardiac dysfunction	MAPK1	S11;S2;S5;S7;S9	5	5	yes	5	yes
+M2	anti-HER2 cardiac dysfunction	MAPK3	S1;S11;S12;S2;S4;S5;S6;S9	8	8	yes	8	yes
+M2	anti-HER2 cardiac dysfunction	MMP2	S10;S9	2	2	yes	2	yes
+M2	anti-HER2 cardiac dysfunction	MTOR	S1;S2;S5	3	3	yes	3	yes
+M2	anti-HER2 cardiac dysfunction	NRG1	S1;S11;S12;S2;S3;S4;S5;S7;S9	9	9	yes	9	yes
+M2	anti-HER2 cardiac dysfunction	PDK1	S11;S5	2	2	yes	2	yes
+M2	anti-HER2 cardiac dysfunction	PTK2	S11;S4	2	2	yes	2	yes
+M3	VEGF-pathway inhibition	ARNT	S1;S2	2	2	yes	2	yes
+M3	VEGF-pathway inhibition	EDN1	S1;S3;S5;S6	4	4	yes	4	yes
+M3	VEGF-pathway inhibition	FLT1	S1;S2;S3;S4;S5	5	5	yes	5	yes
+M3	VEGF-pathway inhibition	FLT4	S1;S2;S5	3	3	yes	3	yes
+M3	VEGF-pathway inhibition	HIF1A	S1;S3;S5	3	3	yes	3	yes
+M3	VEGF-pathway inhibition	KDR	S1;S2;S3;S4;S5;S6;S7;S8	8	8	yes	8	yes
+M3	VEGF-pathway inhibition	NRP1	S1;S2;S5	3	3	yes	3	yes
+M3	VEGF-pathway inhibition	NRP2	S1;S5	2	2	yes	2	yes
+M3	VEGF-pathway inhibition	PDGFRB	S1;S4;S5;S7	4	4	yes	4	yes
+M3	VEGF-pathway inhibition	PGF	S1;S2;S3;S5	4	4	yes	4	yes
+M3	VEGF-pathway inhibition	VEGFA	S1;S2;S3;S4;S5;S6;S7;S8	8	8	yes	8	yes
+M3	VEGF-pathway inhibition	VEGFB	S1;S2;S3;S5	4	4	yes	4	yes
+M3	VEGF-pathway inhibition	VEGFC	S1;S2;S5	3	3	yes	3	yes
+M3	VEGF-pathway inhibition	VEGFD	S1;S2;S5	3	3	yes	3	yes
+M4	proteasome-inhibitor cardiac dysfunction	ATF6	S1;S5	2	2	yes	2	yes
+M4	proteasome-inhibitor cardiac dysfunction	ATG7	S6;S7	2	2	yes	2	yes
+M4	proteasome-inhibitor cardiac dysfunction	BAG3	S3;S4;S7	3	3	yes	3	yes
+M4	proteasome-inhibitor cardiac dysfunction	CRYAB	S6;S7	2	2	yes	2	yes
+M4	proteasome-inhibitor cardiac dysfunction	EIF2AK3	S1;S5;S6	3	3	yes	3	yes
+M4	proteasome-inhibitor cardiac dysfunction	EIF2S1	S1;S5;S6	3	3	yes	3	yes
+M4	proteasome-inhibitor cardiac dysfunction	HSP90AA1	S1;S2;S3;S5	4	4	yes	4	yes
+M4	proteasome-inhibitor cardiac dysfunction	HSPA5	S1;S2;S3;S5;S6;S7	6	6	yes	6	yes
+M4	proteasome-inhibitor cardiac dysfunction	MAP1LC3B	S3;S4;S7	3	3	yes	3	yes
+M4	proteasome-inhibitor cardiac dysfunction	MAP3K7	S4;S7	2	2	yes	0	yes
+M4	proteasome-inhibitor cardiac dysfunction	MDM2	S4;S5	2	2	yes	2	yes
+M4	proteasome-inhibitor cardiac dysfunction	NFKB1	S2;S4;S5;S7	4	4	yes	4	yes
+M4	proteasome-inhibitor cardiac dysfunction	SQSTM1	S6;S7	2	2	yes	2	yes
+M4	proteasome-inhibitor cardiac dysfunction	ULK1	S1;S6;S7	3	3	yes	3	yes
+M4	proteasome-inhibitor cardiac dysfunction	XBP1	S1;S5	2	2	yes	2	yes

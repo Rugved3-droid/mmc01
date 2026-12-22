@@ -1,0 +1,3816 @@
+{
+ "modules": {
+  "M1": {
+   "n_sources": 7,
+   "n_sources_with_fulltext": 7,
+   "genes": {
+    "ACSL4": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S5",
+       "pmcid": "PMC13402738",
+       "tokens": [
+        "ACSL4"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC13339178",
+       "tokens": [
+        "ACSL4"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "ACSL4"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "ATP2A2": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S2",
+       "pmcid": "PMC12193598",
+       "tokens": [
+        "SERCA"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13402738",
+       "tokens": [
+        "SERCA",
+        "SERCA2"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "SERCA2A"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "BCL2": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "BCL-2",
+        "BCL2"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "BCL-2",
+        "BCL2"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "BNIP3": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "BNIP3",
+        "NIP3"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC12425352",
+       "tokens": [
+        "BNIP3"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "BNIP3L": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "NIX"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC12425352",
+       "tokens": [
+        "NIX"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "DNM1L": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "DRP1"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC12425352",
+       "tokens": [
+        "DRP1"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "DRP1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "FAS": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "FAS"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC12193598",
+       "tokens": [
+        "FAS"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "FOXO1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "FOXO1"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "FOXO1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "FUNDC1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "FUNDC1"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC12425352",
+       "tokens": [
+        "FUNDC1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "GATA4": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "GATA4"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC12193598",
+       "tokens": [
+        "GATA4"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "GATA4"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "GPX4": {
+     "declared_sources": 4,
+     "confirmed_sources": 4,
+     "confirmed_sources_section_restricted": 4,
+     "confirmed_sources_unambiguous_symbols": 4,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "GPX4"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13402738",
+       "tokens": [
+        "GPX4"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC13339178",
+       "tokens": [
+        "GPX4"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "GPX4"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "HMOX1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S6",
+       "pmcid": "PMC13339178",
+       "tokens": [
+        "HMOX1"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "HO-1",
+        "HO1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "IL6": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "IL-6",
+        "IL6"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC12193598",
+       "tokens": [
+        "IL-6",
+        "IL6"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "MFN1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "MFN1"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC12425352",
+       "tokens": [
+        "MFN1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "NCOA4": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S5",
+       "pmcid": "PMC13402738",
+       "tokens": [
+        "NCOA4"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC13339178",
+       "tokens": [
+        "NCOA4"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "NLRP3": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "NLRP3"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC12193598",
+       "tokens": [
+        "NLRP3"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC13339178",
+       "tokens": [
+        "NLRP3"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "NRF1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "NRF1"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "NRF1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "OPA1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "OPA1"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "OPA1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "PARP2": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "PARP2"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "PARP2"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "PPARGC1A": {
+     "declared_sources": 4,
+     "confirmed_sources": 4,
+     "confirmed_sources_section_restricted": 4,
+     "confirmed_sources_unambiguous_symbols": 4,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "PGC1"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "PGC-1ALPHA",
+        "PGC1ALPHA"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC12425352",
+       "tokens": [
+        "PGC-1ALPHA",
+        "PGC1",
+        "PGC1ALPHA"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "PGC-1ALPHA",
+        "PGC1ALPHA"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "PPARGC1B": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "PGC1BETA"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC12425352",
+       "tokens": [
+        "PGC1BETA"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "PRKN": {
+     "declared_sources": 4,
+     "confirmed_sources": 4,
+     "confirmed_sources_section_restricted": 4,
+     "confirmed_sources_unambiguous_symbols": 4,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "PARK2",
+        "PARKIN"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "PARKIN"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC12425352",
+       "tokens": [
+        "PARKIN"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "PARKIN"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "SESN2": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "SESN2"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC12425352",
+       "tokens": [
+        "SESN2"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "SIRT1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "SIRT1"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "SIRT1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "SIRT3": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "SIRT3"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "SIRT3"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "SLC40A1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S5",
+       "pmcid": "PMC13402738",
+       "tokens": [
+        "FERROPORTIN",
+        "SLC40A1"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC13339178",
+       "tokens": [
+        "FERROPORTIN",
+        "FPN"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "SLC7A11": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S5",
+       "pmcid": "PMC13402738",
+       "tokens": [
+        "SLC7A11"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC13339178",
+       "tokens": [
+        "SLC7A11"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "SLC8A1": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S2",
+       "pmcid": "PMC12193598",
+       "tokens": [
+        "NCX"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13402738",
+       "tokens": [
+        "NCX"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "NCX"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "STAT3": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "STAT3"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "STAT3"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "TFAM": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC11705644",
+       "tokens": [
+        "TFAM"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "TFAM"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "TFRC": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S5",
+       "pmcid": "PMC13402738",
+       "tokens": [
+        "TFRC"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC13339178",
+       "tokens": [
+        "TFR1"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "TFR1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "TLR4": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "TLR-4",
+        "TLR4"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC12193598",
+       "tokens": [
+        "TLR4"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "TNF": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12031459",
+       "tokens": [
+        "TNF",
+        "TNF-ALPHA",
+        "TNFALPHA"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC12193598",
+       "tokens": [
+        "TNF",
+        "TNF-ALPHA",
+        "TNFALPHA"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "TOP2B": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S5",
+       "pmcid": "PMC13402738",
+       "tokens": [
+        "TOP2BETA"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "TOP2BETA"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    }
+   },
+   "n_symbols_in_two_or_more_sources_not_in_module": 131,
+   "symbols_in_two_or_more_sources_not_in_module": [
+    "ACOT7",
+    "ACTA1",
+    "AHSA1",
+    "AIMP2",
+    "AKT1",
+    "APPL1",
+    "ATF4",
+    "C3ORF62",
+    "CCL3",
+    "CD36",
+    "CDKN1A",
+    "CNTN3",
+    "COL9A2",
+    "COL9A3",
+    "COMP",
+    "CP",
+    "CRMP1",
+    "CYLD",
+    "DAPK2",
+    "DCTN4",
+    "DDIT3",
+    "DENR",
+    "DEPP1",
+    "DESI1",
+    "DGCR2",
+    "DNAH5",
+    "DUOXA1",
+    "EIF2AK3",
+    "EIF2S1",
+    "ELANE",
+    "ELAVL1",
+    "ENG",
+    "ERBB2",
+    "ETFA",
+    "EXOG",
+    "F11R",
+    "FASN",
+    "FAT1",
+    "FBN1",
+    "FHL5",
+    "FIS1",
+    "FOXG1",
+    "FOXO3",
+    "FTH1",
+    "FTO",
+    "GABPA",
+    "GLS",
+    "GLS2",
+    "GOPC",
+    "GTF2H1",
+    "HSPA5",
+    "ICOS",
+    "IFI6",
+    "IGF2BP2",
+    "ISYNA1",
+    "ITLN1",
+    "JUN",
+    "KCTD11",
+    "KEAP1",
+    "KHDRBS1",
+    "KL",
+    "LARGE1",
+    "LITAF",
+    "MAGEE1",
+    "MAP1LC3A",
+    "MAPK14",
+    "MARCHF8",
+    "MED12",
+    "METTL3",
+    "MFAP1",
+    "MFN2",
+    "MLXIP",
+    "MTOR",
+    "MUC1",
+    "MYD88",
+    "MYLIP",
+    "NFE2L1",
+    "NFE2L2",
+    "NFKB1",
+    "NOS2",
+    "NSG1",
+    "NSMAF",
+    "NUP62",
+    "PARP1",
+    "PER1",
+    "PGC",
+    "PHB2",
+    "PIK3CA",
+    "PINK1",
+    "POTEM",
+    "PRKAA2",
+    "PROC",
+    "PTEN",
+    "PTPN14",
+    "PUM3",
+    "RAC1",
+    "RASA1",
+    "REN",
+    "RNASE1",
+    "RNF2",
+    "ROS1",
+    "SCN8A",
+    "SERPINA3",
+    "SERPINB1",
+    "SGK1",
+    "SIRT6",
+    "SLC25A10",
+    "SLC35G1",
+    "SLC5A2",
+    "SMIM10L2A",
+    "SOD2",
+    "SPATA2",
+    "SQSTM1",
+    "SRR",
+    "STING1",
+    "SUPT16H",
+    "TANK",
+    "TBATA",
+    "TCEAL1",
+    "TCF23",
+    "TFEB",
+    "TLX2",
+    "TNFSF13B",
+    "TNFSF14",
+    "TNIP1",
+    "TP53",
+    "UTRN",
+    "WDTC1",
+    "XIRP1",
+    "YY1AP1",
+    "ZBP1"
+   ]
+  },
+  "M2": {
+   "n_sources": 13,
+   "n_sources_with_fulltext": 13,
+   "genes": {
+    "AKT1": {
+     "declared_sources": 11,
+     "confirmed_sources": 11,
+     "confirmed_sources_section_restricted": 11,
+     "confirmed_sources_unambiguous_symbols": 11,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC10127350",
+       "tokens": [
+        "AKT"
+       ]
+      },
+      {
+       "source": "S10",
+       "pmcid": "PMC13312650",
+       "tokens": [
+        "AKT"
+       ]
+      },
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "AKT"
+       ]
+      },
+      {
+       "source": "S12",
+       "pmcid": "PMC3497272",
+       "tokens": [
+        "AKT"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC8789882",
+       "tokens": [
+        "AKT"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC4395047",
+       "tokens": [
+        "AKT",
+        "PKB"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "AKT",
+        "PKB"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "AKT"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13073610",
+       "tokens": [
+        "AKT"
+       ]
+      },
+      {
+       "source": "S8",
+       "pmcid": "PMC13590445",
+       "tokens": [
+        "AKT"
+       ]
+      },
+      {
+       "source": "S9",
+       "pmcid": "PMC8591078",
+       "tokens": [
+        "AKT"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "BCL2L1": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S12",
+       "pmcid": "PMC3497272",
+       "tokens": [
+        "BCL-X",
+        "BCL-XL",
+        "BCL-XS",
+        "BCLX"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC5070246",
+       "tokens": [
+        "BCL-XL",
+        "BCL-XS",
+        "BCLXL",
+        "BCLXS"
+       ]
+      },
+      {
+       "source": "S9",
+       "pmcid": "PMC8591078",
+       "tokens": [
+        "BCL-X",
+        "BCL-XL",
+        "BCL-XS",
+        "BCLX"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "EGF": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "EGF"
+       ]
+      },
+      {
+       "source": "S12",
+       "pmcid": "PMC3497272",
+       "tokens": [
+        "EGF"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "EGF"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "EGFR": {
+     "declared_sources": 7,
+     "confirmed_sources": 7,
+     "confirmed_sources_section_restricted": 7,
+     "confirmed_sources_unambiguous_symbols": 7,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "EGFR",
+        "ERBB",
+        "ERBB1"
+       ]
+      },
+      {
+       "source": "S12",
+       "pmcid": "PMC3497272",
+       "tokens": [
+        "EGFR",
+        "ERBB",
+        "ERBB1"
+       ]
+      },
+      {
+       "source": "S13",
+       "pmcid": "PMC11842234",
+       "tokens": [
+        "EGFR"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC8789882",
+       "tokens": [
+        "EGFR",
+        "ERBB"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC5070246",
+       "tokens": [
+        "EGFR",
+        "ERBB"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "EGFR",
+        "ERBB",
+        "ERBB1"
+       ]
+      },
+      {
+       "source": "S9",
+       "pmcid": "PMC8591078",
+       "tokens": [
+        "EGFR",
+        "ERBB"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "ERBB2": {
+     "declared_sources": 13,
+     "confirmed_sources": 13,
+     "confirmed_sources_section_restricted": 13,
+     "confirmed_sources_unambiguous_symbols": 13,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC10127350",
+       "tokens": [
+        "ERBB2",
+        "HER-2",
+        "HER2",
+        "NEU"
+       ]
+      },
+      {
+       "source": "S10",
+       "pmcid": "PMC13312650",
+       "tokens": [
+        "HER-2",
+        "HER2"
+       ]
+      },
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "ERBB2",
+        "HER-2",
+        "HER2"
+       ]
+      },
+      {
+       "source": "S12",
+       "pmcid": "PMC3497272",
+       "tokens": [
+        "ERBB2",
+        "HER2",
+        "NEU"
+       ]
+      },
+      {
+       "source": "S13",
+       "pmcid": "PMC11842234",
+       "tokens": [
+        "ERBB2",
+        "HER-2",
+        "HER2",
+        "NEU"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC8789882",
+       "tokens": [
+        "ERBB2",
+        "HER-2",
+        "HER2"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC5070246",
+       "tokens": [
+        "ERBB2",
+        "HER-2",
+        "HER2",
+        "NEU"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC4395047",
+       "tokens": [
+        "ERBB2",
+        "HER2",
+        "NEU"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "ERBB2",
+        "HER2"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "HER2"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13073610",
+       "tokens": [
+        "ERBB2",
+        "HER2"
+       ]
+      },
+      {
+       "source": "S8",
+       "pmcid": "PMC13590445",
+       "tokens": [
+        "ERBB2",
+        "HER2"
+       ]
+      },
+      {
+       "source": "S9",
+       "pmcid": "PMC8591078",
+       "tokens": [
+        "ERBB2",
+        "HER-2",
+        "HER2",
+        "NEU"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "ERBB3": {
+     "declared_sources": 10,
+     "confirmed_sources": 10,
+     "confirmed_sources_section_restricted": 10,
+     "confirmed_sources_unambiguous_symbols": 10,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC10127350",
+       "tokens": [
+        "HER3"
+       ]
+      },
+      {
+       "source": "S10",
+       "pmcid": "PMC13312650",
+       "tokens": [
+        "HER3"
+       ]
+      },
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "ERBB3"
+       ]
+      },
+      {
+       "source": "S12",
+       "pmcid": "PMC3497272",
+       "tokens": [
+        "ERBB3",
+        "HER3"
+       ]
+      },
+      {
+       "source": "S13",
+       "pmcid": "PMC11842234",
+       "tokens": [
+        "HER3"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC8789882",
+       "tokens": [
+        "HER3"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC5070246",
+       "tokens": [
+        "HER3"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC4395047",
+       "tokens": [
+        "ERBB3"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "ERBB3",
+        "HER3"
+       ]
+      },
+      {
+       "source": "S9",
+       "pmcid": "PMC8591078",
+       "tokens": [
+        "ERBB3",
+        "HER3"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "ERBB4": {
+     "declared_sources": 9,
+     "confirmed_sources": 9,
+     "confirmed_sources_section_restricted": 9,
+     "confirmed_sources_unambiguous_symbols": 9,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "ERBB4"
+       ]
+      },
+      {
+       "source": "S12",
+       "pmcid": "PMC3497272",
+       "tokens": [
+        "ERBB4",
+        "HER4"
+       ]
+      },
+      {
+       "source": "S13",
+       "pmcid": "PMC11842234",
+       "tokens": [
+        "HER4"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC8789882",
+       "tokens": [
+        "HER4"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC5070246",
+       "tokens": [
+        "HER4"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC4395047",
+       "tokens": [
+        "ERBB4"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "ERBB4",
+        "HER4"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13073610",
+       "tokens": [
+        "ERBB4"
+       ]
+      },
+      {
+       "source": "S9",
+       "pmcid": "PMC8591078",
+       "tokens": [
+        "ERBB4",
+        "HER4"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "IGF1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S4",
+       "pmcid": "PMC4395047",
+       "tokens": [
+        "IGF",
+        "IGF1"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "IGF"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "MAPK1": {
+     "declared_sources": 5,
+     "confirmed_sources": 5,
+     "confirmed_sources_section_restricted": 5,
+     "confirmed_sources_unambiguous_symbols": 5,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "ERK"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC8789882",
+       "tokens": [
+        "ERK"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "ERK"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13073610",
+       "tokens": [
+        "ERK"
+       ]
+      },
+      {
+       "source": "S9",
+       "pmcid": "PMC8591078",
+       "tokens": [
+        "ERK"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "MAPK3": {
+     "declared_sources": 8,
+     "confirmed_sources": 8,
+     "confirmed_sources_section_restricted": 8,
+     "confirmed_sources_unambiguous_symbols": 8,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC10127350",
+       "tokens": [
+        "ERK1"
+       ]
+      },
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "ERK1"
+       ]
+      },
+      {
+       "source": "S12",
+       "pmcid": "PMC3497272",
+       "tokens": [
+        "ERK1"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC8789882",
+       "tokens": [
+        "ERK1"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC4395047",
+       "tokens": [
+        "ERK1"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "ERK1"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC12584439",
+       "tokens": [
+        "ERK1"
+       ]
+      },
+      {
+       "source": "S9",
+       "pmcid": "PMC8591078",
+       "tokens": [
+        "ERK1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "MMP2": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S10",
+       "pmcid": "PMC13312650",
+       "tokens": [
+        "MMP-2",
+        "MMP2"
+       ]
+      },
+      {
+       "source": "S9",
+       "pmcid": "PMC8591078",
+       "tokens": [
+        "MMP2"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "MTOR": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC10127350",
+       "tokens": [
+        "MTOR"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC8789882",
+       "tokens": [
+        "MTOR"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "MTOR"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "NRG1": {
+     "declared_sources": 9,
+     "confirmed_sources": 9,
+     "confirmed_sources_section_restricted": 9,
+     "confirmed_sources_unambiguous_symbols": 9,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC10127350",
+       "tokens": [
+        "NEUREGULIN1",
+        "NRG1"
+       ]
+      },
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "NEUREGULIN1",
+        "NRG1",
+        "NRG1BETA"
+       ]
+      },
+      {
+       "source": "S12",
+       "pmcid": "PMC3497272",
+       "tokens": [
+        "NEUREGULIN1",
+        "NRG1"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC8789882",
+       "tokens": [
+        "NEUREGULIN1",
+        "NRG1"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC5070246",
+       "tokens": [
+        "NEUREGULIN1",
+        "NRG1"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC4395047",
+       "tokens": [
+        "NEUREGULIN1",
+        "NRG1",
+        "NRG1BETA"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "NEUREGULIN1",
+        "NRG1",
+        "NRG1BETA"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13073610",
+       "tokens": [
+        "NEUREGULIN1",
+        "NRG1"
+       ]
+      },
+      {
+       "source": "S9",
+       "pmcid": "PMC8591078",
+       "tokens": [
+        "NEUREGULIN1",
+        "NRG1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "PDK1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "PDK1"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC9471952",
+       "tokens": [
+        "PDK1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "PTK2": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S11",
+       "pmcid": "PMC5011481",
+       "tokens": [
+        "FAK"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC4395047",
+       "tokens": [
+        "FAK"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    }
+   },
+   "n_symbols_in_two_or_more_sources_not_in_module": 168,
+   "symbols_in_two_or_more_sources_not_in_module": [
+    "ABL2",
+    "ACACA",
+    "ACE",
+    "ACOT7",
+    "ACTA1",
+    "ADAM19",
+    "AGO2",
+    "AGRP",
+    "AICDA",
+    "AKAP13",
+    "ANP32B",
+    "APEX1",
+    "APPL1",
+    "AR",
+    "ATG5",
+    "AURKA",
+    "AZIN2",
+    "BCL2",
+    "BEST1",
+    "BMPR2",
+    "BRD2",
+    "C16ORF82",
+    "C3ORF62",
+    "CARTPT",
+    "CCL3",
+    "CD274",
+    "CD2AP",
+    "CDH3",
+    "CEL",
+    "CHIA",
+    "CIRSR",
+    "COL9A2",
+    "COL9A3",
+    "COMP",
+    "CORT",
+    "COX8A",
+    "CP",
+    "CRP",
+    "CTLA4",
+    "CXADR",
+    "CYTIP",
+    "DCSTAMP",
+    "DEPP1",
+    "DESI1",
+    "DMPK",
+    "DUOXA1",
+    "DYRK3",
+    "EFS",
+    "EGR3",
+    "ENG",
+    "EPHB2",
+    "ETFA",
+    "EXOG",
+    "F11R",
+    "FAM3B",
+    "FANCE",
+    "FBN1",
+    "FHL5",
+    "GC",
+    "GDF15",
+    "GLS",
+    "GLS2",
+    "GOPC",
+    "HNRNPU",
+    "ICOS",
+    "IFITM1",
+    "IK",
+    "IL6",
+    "KCNJ5",
+    "KCNK3",
+    "KCTD11",
+    "KIDINS220",
+    "KL",
+    "KY",
+    "LARGE1",
+    "LITAF",
+    "MAGEE1",
+    "MAP6",
+    "MARCHF8",
+    "MBNL1",
+    "MCAT",
+    "MET",
+    "MFAP1",
+    "MLXIP",
+    "MMRN1",
+    "MPO",
+    "MTUS1",
+    "MTUS2",
+    "MUC1",
+    "MYLIP",
+    "NDUFAB1",
+    "NEU1",
+    "NFKB1",
+    "NLRP3",
+    "NOS3",
+    "NR1I3",
+    "NR4A3",
+    "NSMAF",
+    "OXCT2",
+    "PAEP",
+    "PDCD1",
+    "PDLIM5",
+    "PDPK1",
+    "PER1",
+    "PGC",
+    "PHB2",
+    "PIK3CA",
+    "PINK1",
+    "POLR3E",
+    "POTEM",
+    "PPARGC1A",
+    "PRKAA2",
+    "PROC",
+    "PSD4",
+    "PSMB6",
+    "PTPN14",
+    "RAB3D",
+    "RARG",
+    "RASA1",
+    "RBM15",
+    "REN",
+    "RERE",
+    "RNF2",
+    "ROS1",
+    "RRAD",
+    "RXFP2",
+    "SARS2",
+    "SCN8A",
+    "SEPTIN4",
+    "SERPINA3",
+    "SLC16A1",
+    "SLC35G1",
+    "SLC5A8",
+    "SLTM",
+    "SMIM10L2A",
+    "SNCA",
+    "SOAT1",
+    "SPATA2",
+    "SPG7",
+    "SRC",
+    "STAT3",
+    "SUPT16H",
+    "TBATA",
+    "TCF23",
+    "TCFL5",
+    "TG",
+    "TGFB1",
+    "TH",
+    "TNF",
+    "TNFRSF11A",
+    "TNFSF13",
+    "TNFSF13B",
+    "TNFSF14",
+    "TNIP1",
+    "TNIP3",
+    "TNNI3",
+    "TNNT1",
+    "TOP2A",
+    "TOP2B",
+    "TP53",
+    "TSC1",
+    "TSC2",
+    "TWIST1",
+    "UBXN11",
+    "VEGFA",
+    "YES1",
+    "YY1",
+    "YY1AP1"
+   ]
+  },
+  "M3": {
+   "n_sources": 8,
+   "n_sources_with_fulltext": 8,
+   "genes": {
+    "ARNT": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "HIF-1BETA",
+        "HIF1BETA"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11117514",
+       "tokens": [
+        "HIF-1BETA",
+        "HIF1BETA"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "EDN1": {
+     "declared_sources": 4,
+     "confirmed_sources": 4,
+     "confirmed_sources_section_restricted": 4,
+     "confirmed_sources_unambiguous_symbols": 4,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "ET1"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC13746687",
+       "tokens": [
+        "ET1"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "ET1"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC13560215",
+       "tokens": [
+        "ET1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "FLT1": {
+     "declared_sources": 5,
+     "confirmed_sources": 5,
+     "confirmed_sources_section_restricted": 5,
+     "confirmed_sources_unambiguous_symbols": 5,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "FLT",
+        "FLT1",
+        "VEGFR1"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11117514",
+       "tokens": [
+        "VEGFR1"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC13746687",
+       "tokens": [
+        "VEGFR1"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC13160817",
+       "tokens": [
+        "VEGFR1"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "FLT",
+        "FLT1",
+        "VEGFR1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "FLT4": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "FLT4",
+        "VEGFR-3",
+        "VEGFR3"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11117514",
+       "tokens": [
+        "VEGFR3"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "FLT4",
+        "VEGFR-3",
+        "VEGFR3"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "HIF1A": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "HIF-1ALPHA",
+        "HIF1",
+        "HIF1A",
+        "HIF1ALPHA"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC13746687",
+       "tokens": [
+        "HIF-1ALPHA",
+        "HIF1ALPHA"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "HIF-1ALPHA",
+        "HIF1ALPHA"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "KDR": {
+     "declared_sources": 8,
+     "confirmed_sources": 8,
+     "confirmed_sources_section_restricted": 8,
+     "confirmed_sources_unambiguous_symbols": 8,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "FLK1",
+        "KDR",
+        "VEGFR",
+        "VEGFR2"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11117514",
+       "tokens": [
+        "VEGFR",
+        "VEGFR2"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC13746687",
+       "tokens": [
+        "VEGFR",
+        "VEGFR2"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC13160817",
+       "tokens": [
+        "VEGFR"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "FLK1",
+        "KDR",
+        "VEGFR",
+        "VEGFR2"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC13560215",
+       "tokens": [
+        "VEGFR2"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13029070",
+       "tokens": [
+        "VEGFR",
+        "VEGFR2"
+       ]
+      },
+      {
+       "source": "S8",
+       "pmcid": "PMC13216190",
+       "tokens": [
+        "VEGFR"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "NRP1": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "NRP",
+        "NRP1"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11117514",
+       "tokens": [
+        "NRP1"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "NRP1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "NRP2": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "NRP2"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "NRP2"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "PDGFRB": {
+     "declared_sources": 4,
+     "confirmed_sources": 4,
+     "confirmed_sources_section_restricted": 4,
+     "confirmed_sources_unambiguous_symbols": 4,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "PDGFR"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC13160817",
+       "tokens": [
+        "PDGFR"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "PDGFR"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13029070",
+       "tokens": [
+        "PDGFR"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "PGF": {
+     "declared_sources": 4,
+     "confirmed_sources": 4,
+     "confirmed_sources_section_restricted": 4,
+     "confirmed_sources_unambiguous_symbols": 4,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "PIGF",
+        "PLGF",
+        "PLGF-2",
+        "PLGF2"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11117514",
+       "tokens": [
+        "PGF"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC13746687",
+       "tokens": [
+        "PLGF"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "PLGF"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "VEGFA": {
+     "declared_sources": 8,
+     "confirmed_sources": 8,
+     "confirmed_sources_section_restricted": 8,
+     "confirmed_sources_unambiguous_symbols": 8,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "VEGF",
+        "VEGF-A",
+        "VEGFA",
+        "VPF"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11117514",
+       "tokens": [
+        "VEGF",
+        "VEGF-A",
+        "VEGFA"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC13746687",
+       "tokens": [
+        "VEGF",
+        "VEGF-A",
+        "VEGFA"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC13160817",
+       "tokens": [
+        "VEGF",
+        "VEGF-A",
+        "VEGFA"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "VEGF",
+        "VEGF-A",
+        "VEGFA"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC13560215",
+       "tokens": [
+        "VEGF",
+        "VEGF-A",
+        "VEGFA"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13029070",
+       "tokens": [
+        "VEGF"
+       ]
+      },
+      {
+       "source": "S8",
+       "pmcid": "PMC13216190",
+       "tokens": [
+        "VEGF"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "VEGFB": {
+     "declared_sources": 4,
+     "confirmed_sources": 4,
+     "confirmed_sources_section_restricted": 4,
+     "confirmed_sources_unambiguous_symbols": 4,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "VEGFB"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11117514",
+       "tokens": [
+        "VEGFB"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC13746687",
+       "tokens": [
+        "VEGFB"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "VEGFB"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "VEGFC": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "VEGF-C",
+        "VEGFC"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11117514",
+       "tokens": [
+        "VEGF-C",
+        "VEGFC"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "VEGF-C",
+        "VEGFC"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "VEGFD": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC12086256",
+       "tokens": [
+        "VEGF-D",
+        "VEGFD"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11117514",
+       "tokens": [
+        "VEGF-D",
+        "VEGFD"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13705326",
+       "tokens": [
+        "VEGF-D",
+        "VEGFD"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    }
+   },
+   "n_symbols_in_two_or_more_sources_not_in_module": 163,
+   "symbols_in_two_or_more_sources_not_in_module": [
+    "ABL1",
+    "ACACA",
+    "ACE",
+    "ACOT7",
+    "ACP5",
+    "ADAM17",
+    "ADCY10",
+    "AGFG1",
+    "AHSA1",
+    "AIMP2",
+    "AKR1B10",
+    "AKT1",
+    "AOC2",
+    "APPL1",
+    "AXL",
+    "BCR",
+    "BEST1",
+    "BMPR2",
+    "BRAF",
+    "BRD2",
+    "CCL3",
+    "CD2AP",
+    "CD36",
+    "CD4",
+    "CD40LG",
+    "CD8A",
+    "CIRSR",
+    "COL9A2",
+    "COL9A3",
+    "COMP",
+    "COX8A",
+    "CRP",
+    "CSF1R",
+    "CXCR3",
+    "DBP",
+    "DEPP1",
+    "DES",
+    "DESI1",
+    "DUOXA1",
+    "DYRK3",
+    "EDNRA",
+    "EGFR",
+    "EGR1",
+    "EIF1",
+    "ELK3",
+    "ENG",
+    "EPHB2",
+    "ERBB2",
+    "ESR1",
+    "EXOG",
+    "F11R",
+    "FAM3A",
+    "FAM3B",
+    "FANCE",
+    "FATE1",
+    "FBN1",
+    "FER",
+    "FGFR1",
+    "FHL5",
+    "FLT3",
+    "FOXG1",
+    "GC",
+    "GLS",
+    "GLS2",
+    "GOPC",
+    "GPR162",
+    "HAL",
+    "HGF",
+    "HSD17B4",
+    "HYCC1",
+    "ICAM1",
+    "IFI6",
+    "IK",
+    "IL10",
+    "IL1B",
+    "IL6",
+    "ITFG1",
+    "KCNH2",
+    "KCNJ5",
+    "KCTD11",
+    "KIDINS220",
+    "KIT",
+    "LARGE1",
+    "LIPA",
+    "LITAF",
+    "MAGEE1",
+    "MAPK1",
+    "MAPK14",
+    "MAPK3",
+    "MARCHF8",
+    "MBNL1",
+    "MET",
+    "METTL8",
+    "MFAP1",
+    "MLXIP",
+    "MMP9",
+    "MST1R",
+    "MTOR",
+    "MTTP",
+    "MTUS1",
+    "MTUS2",
+    "MYC",
+    "MYLIP",
+    "NAP1L1",
+    "NELL2",
+    "NEUROD1",
+    "NF2",
+    "NFKB1",
+    "NLRP3",
+    "NOS3",
+    "NSMAF",
+    "OPTN",
+    "OXCT2",
+    "PDLIM5",
+    "PER1",
+    "PGC",
+    "PIK3CA",
+    "POTEM",
+    "PPARGC1A",
+    "PRKAA2",
+    "PROC",
+    "PRRT2",
+    "PTPN5",
+    "REN",
+    "RET",
+    "RNF2",
+    "ROS1",
+    "SCN8A",
+    "SCYL1",
+    "SERPINA3",
+    "SH3YL1",
+    "SLC35G1",
+    "SLC6A2",
+    "SLTM",
+    "SMG1",
+    "SMIM10L2A",
+    "SOAT1",
+    "SOS1",
+    "SP1",
+    "SPACA9",
+    "SPEN",
+    "SPG21",
+    "SRC",
+    "STAT3",
+    "TBATA",
+    "TCF23",
+    "TGFB1",
+    "TNF",
+    "TNFRSF19",
+    "TNFSF14",
+    "TNIP1",
+    "TP53",
+    "TRRAP",
+    "TSLIG1",
+    "TSTD1",
+    "TUBB4B",
+    "VCAM1",
+    "WDTC1",
+    "XIRP1",
+    "XRCC1",
+    "YAP1",
+    "YY1AP1",
+    "ZBP1"
+   ]
+  },
+  "M4": {
+   "n_sources": 7,
+   "n_sources_with_fulltext": 7,
+   "genes": {
+    "ATF6": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC11602306",
+       "tokens": [
+        "ATF6"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13451158",
+       "tokens": [
+        "ATF6"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "ATG7": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S6",
+       "pmcid": "PMC6316637",
+       "tokens": [
+        "ATG7"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13299037",
+       "tokens": [
+        "ATG7"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "BAG3": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC13424589",
+       "tokens": [
+        "BAG3"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC13392875",
+       "tokens": [
+        "BAG3"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13299037",
+       "tokens": [
+        "BAG3"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "CRYAB": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S6",
+       "pmcid": "PMC6316637",
+       "tokens": [
+        "ALPHABCRYSTALLIN",
+        "HSPB5"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13299037",
+       "tokens": [
+        "ALPHABCRYSTALLIN",
+        "CRYAB"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "EIF2AK3": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC11602306",
+       "tokens": [
+        "PERK"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13451158",
+       "tokens": [
+        "PERK"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC6316637",
+       "tokens": [
+        "PERK"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "EIF2S1": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC11602306",
+       "tokens": [
+        "EIF2A",
+        "EIF2ALPHA"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13451158",
+       "tokens": [
+        "EIF2A",
+        "EIF2ALPHA"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC6316637",
+       "tokens": [
+        "EIF2ALPHA"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "HSP90AA1": {
+     "declared_sources": 4,
+     "confirmed_sources": 4,
+     "confirmed_sources_section_restricted": 4,
+     "confirmed_sources_unambiguous_symbols": 4,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC11602306",
+       "tokens": [
+        "HSP90"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11983411",
+       "tokens": [
+        "HSP90"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC13424589",
+       "tokens": [
+        "HSP90AA1"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13451158",
+       "tokens": [
+        "HSP90"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "HSPA5": {
+     "declared_sources": 6,
+     "confirmed_sources": 6,
+     "confirmed_sources_section_restricted": 6,
+     "confirmed_sources_unambiguous_symbols": 6,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC11602306",
+       "tokens": [
+        "BIP",
+        "GRP78"
+       ]
+      },
+      {
+       "source": "S2",
+       "pmcid": "PMC11983411",
+       "tokens": [
+        "BIP",
+        "GRP78"
+       ]
+      },
+      {
+       "source": "S3",
+       "pmcid": "PMC13424589",
+       "tokens": [
+        "BIP",
+        "GRP78"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13451158",
+       "tokens": [
+        "BIP",
+        "GRP78",
+        "HSPA5"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC6316637",
+       "tokens": [
+        "BIP",
+        "GRP78"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13299037",
+       "tokens": [
+        "BIP",
+        "GRP78"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "MAP1LC3B": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S3",
+       "pmcid": "PMC13424589",
+       "tokens": [
+        "LC3B"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC13392875",
+       "tokens": [
+        "LC3"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13299037",
+       "tokens": [
+        "LC3",
+        "LC3B",
+        "LC3II"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "MAP3K7": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 0,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": false,
+     "confirmed": [
+      {
+       "source": "S4",
+       "pmcid": "PMC13392875",
+       "tokens": [
+        "TAK1"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13299037",
+       "tokens": [
+        "TAK1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "MDM2": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S4",
+       "pmcid": "PMC13392875",
+       "tokens": [
+        "MDM2"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13451158",
+       "tokens": [
+        "MDM2"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "NFKB1": {
+     "declared_sources": 4,
+     "confirmed_sources": 4,
+     "confirmed_sources_section_restricted": 4,
+     "confirmed_sources_unambiguous_symbols": 4,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S2",
+       "pmcid": "PMC11983411",
+       "tokens": [
+        "NF-KAPPAB",
+        "NFKAPPAB"
+       ]
+      },
+      {
+       "source": "S4",
+       "pmcid": "PMC13392875",
+       "tokens": [
+        "NF-KAPPAB",
+        "NFKAPPAB",
+        "NFKB"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13451158",
+       "tokens": [
+        "NF-KAPPAB",
+        "NFKAPPAB"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13299037",
+       "tokens": [
+        "NF-KAPPAB",
+        "NFKAPPAB"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "SQSTM1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S6",
+       "pmcid": "PMC6316637",
+       "tokens": [
+        "P62",
+        "SQSTM1"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13299037",
+       "tokens": [
+        "P62",
+        "SQSTM1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "ULK1": {
+     "declared_sources": 3,
+     "confirmed_sources": 3,
+     "confirmed_sources_section_restricted": 3,
+     "confirmed_sources_unambiguous_symbols": 3,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC11602306",
+       "tokens": [
+        "ULK1"
+       ]
+      },
+      {
+       "source": "S6",
+       "pmcid": "PMC6316637",
+       "tokens": [
+        "ULK1"
+       ]
+      },
+      {
+       "source": "S7",
+       "pmcid": "PMC13299037",
+       "tokens": [
+        "ULK1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    },
+    "XBP1": {
+     "declared_sources": 2,
+     "confirmed_sources": 2,
+     "confirmed_sources_section_restricted": 2,
+     "confirmed_sources_unambiguous_symbols": 2,
+     "two_source_rule_confirmed": true,
+     "two_source_rule_confirmed_section_restricted": true,
+     "two_source_rule_confirmed_unambiguous": true,
+     "confirmed": [
+      {
+       "source": "S1",
+       "pmcid": "PMC11602306",
+       "tokens": [
+        "XBP1"
+       ]
+      },
+      {
+       "source": "S5",
+       "pmcid": "PMC13451158",
+       "tokens": [
+        "XBP1"
+       ]
+      }
+     ],
+     "unconfirmed": []
+    }
+   },
+   "n_symbols_in_two_or_more_sources_not_in_module": 148,
+   "symbols_in_two_or_more_sources_not_in_module": [
+    "ACOT7",
+    "ACTA1",
+    "AGRP",
+    "AHSA1",
+    "AIFM2",
+    "AIMP2",
+    "AKT1",
+    "AMACR",
+    "AOC2",
+    "APEX1",
+    "ATF4",
+    "ATG5",
+    "BCL2",
+    "BEST1",
+    "BRD2",
+    "BRD4",
+    "C16ORF82",
+    "CA2",
+    "CCL3",
+    "CD2AP",
+    "CD36",
+    "CDA",
+    "CDIPT",
+    "CIRSR",
+    "COL9A2",
+    "COL9A3",
+    "COMP",
+    "DCTN4",
+    "DDIT3",
+    "DESI1",
+    "DUOXA1",
+    "EGFR",
+    "EIF2A",
+    "ELAVL1",
+    "ELAVL2",
+    "ENG",
+    "ERBB2",
+    "ERN1",
+    "ESR1",
+    "EXOG",
+    "F11R",
+    "FAM3B",
+    "FANCE",
+    "FATE1",
+    "FBN1",
+    "FBXO32",
+    "FHL5",
+    "FOS",
+    "FOXO3",
+    "FUNDC1",
+    "GABPA",
+    "GLI3",
+    "GLS",
+    "GLS2",
+    "GTF2H1",
+    "HIF1A",
+    "HMBS",
+    "HSF1",
+    "HSPA8",
+    "HSPB1",
+    "HSPB6",
+    "HSPB7",
+    "ICAM1",
+    "ICOS",
+    "IGF2BP2",
+    "IL1B",
+    "IL6",
+    "JUN",
+    "KCNJ5",
+    "KCNK3",
+    "KCTD11",
+    "KHDRBS1",
+    "KY",
+    "LARGE1",
+    "LITAF",
+    "MAGEE1",
+    "MAP1LC3A",
+    "MAPK14",
+    "MAPK8",
+    "MARCHF8",
+    "MAVS",
+    "MBNL1",
+    "MFAP1",
+    "MFN2",
+    "MLXIP",
+    "MST1R",
+    "MTOR",
+    "MYH7",
+    "MYLIP",
+    "NELFCD",
+    "NEUROD1",
+    "NFE2L2",
+    "NLRP3",
+    "NR2C2",
+    "NR5A1",
+    "NSMAF",
+    "NUP62",
+    "PAPPA",
+    "PDLIM5",
+    "PINK1",
+    "PLXNA3",
+    "PMEL",
+    "POTEM",
+    "PPARGC1A",
+    "PRKAA2",
+    "PRKN",
+    "PROC",
+    "PTEN",
+    "PTPN14",
+    "PTPN5",
+    "RASA1",
+    "REN",
+    "RHO",
+    "RHOD",
+    "RNF2",
+    "ROS1",
+    "SCN8A",
+    "SEPTIN4",
+    "SERPINA3",
+    "SIRT1",
+    "SLC35G1",
+    "SMIM10L2A",
+    "SPEN",
+    "SPG7",
+    "SPRING1",
+    "STAT3",
+    "STIL",
+    "STUB1",
+    "TANK",
+    "TBATA",
+    "TCFL5",
+    "TNF",
+    "TNFSF14",
+    "TNIP1",
+    "TNNT1",
+    "TP53",
+    "TRAF2",
+    "TRIM35",
+    "TRIM63",
+    "TRIM9",
+    "TSLIG1",
+    "TUBB4A",
+    "TUBB4B",
+    "UBD",
+    "UBXN11",
+    "VCAM1",
+    "WAPL",
+    "YY1AP1"
+   ]
+  }
+ },
+ "n_sources_read": 34,
+ "dropped_sections": {
+  "PMC12031459": [
+   "Therapeutic Attempts to Reduce DIC",
+   "5. Conclusions"
+  ],
+  "PMC12193598": [
+   "12. Structural and Functional Cardiac Changes Detected by Imaging",
+   "13. Biomarkers of Cardiotoxicity in Doxorubicin-Treated Patients",
+   "16. Cardioprotective Strategies and Interventions",
+   "17. Monitoring Guidelines and Risk Stratification",
+   "18. Conclusions and Future Directions",
+   "References"
+  ],
+  "PMC11705644": [
+   "1.4 Prevention and treatment of AIC",
+   "3. Natural products regulate mitochondrial quality control to prevent AIC",
+   "Conclusions"
+  ],
+  "PMC12425352": [
+   "Potential applications and innovative treatments",
+   "Conclusions and future perspectives"
+  ],
+  "PMC13402738": [
+   "8. Conclusion",
+   "References"
+  ],
+  "PMC13339178": [
+   "3. Mechanism-Based Therapeutic Strategies",
+   "4. Integrated Surveillance Across the Clinical Continuum",
+   "5. Conclusions and Future Perspectives",
+   "References"
+  ],
+  "PMC12584439": [
+   "Diagnostic tools and biomarkers for chemotherapy-induced cardiotoxicity",
+   "Preventive strategies for chemotherapy-induced cardiotoxicity",
+   "Limitations of current preventive approaches",
+   "Emerging cardioprotective agents: the role of SGLT2 inhibitors",
+   "Dapagliflozin as a potential cardioprotective agent in oncology",
+   "Conclusion",
+   "References"
+  ],
+  "PMC10127350": [
+   "Patient-based data is currently insufficient to confidently recommend exercise treatment",
+   "Conclusion",
+   "References"
+  ],
+  "PMC8789882": [
+   "Prevention and Treatment of TIC",
+   "References"
+  ],
+  "PMC5070246": [
+   "Biomarkers",
+   "Functional imaging",
+   "Cardioprotective strategies",
+   "Conclusions",
+   "References"
+  ],
+  "PMC4395047": [
+   "NRG-1 in Clinical Trials",
+   "Conclusion",
+   "REFERENCES"
+  ],
+  "PMC9471952": [
+   "4 NRG1 as a potential therapeutic target for cardiac repair",
+   "5 Concluding remarks and future directions"
+  ],
+  "PMC13073610": [
+   "4. Immunotherapy and CAR-T Cell Therapy: Cardiovascular Implications",
+   "8. Clinical Trial Evidence and Prophylaxis",
+   "9. Current Guidelines for Cardio-Monitoring and Management of Suspected Cardiotoxicity",
+   "13. Conclusions",
+   "References"
+  ],
+  "PMC13590445": [
+   "CAR-T Cell Therapy",
+   "Bispecific T-cell Engagers (BiTEs) and Tumor-infiltrating Lymphocyte (TIL) Therapy",
+   "Limitations of Current Evidence and Future Directions",
+   "Conclusions"
+  ],
+  "PMC8591078": [
+   "4 Diagnostic Strategies",
+   "5 Preventive Measures",
+   "References"
+  ],
+  "PMC13312650": [
+   "MAbs used in breast cancer treatment",
+   "Risk factors for cardiotoxicity during mAb treatment in patients with breast cancer",
+   "Prevention and treatment of antibody-induced cardiotoxicity",
+   "Conclusion"
+  ],
+  "PMC5011481": [
+   "Conclusions"
+  ],
+  "PMC3497272": [
+   "References"
+  ],
+  "PMC11842234": [
+   "Cardiotoxicity clinical biomarkers",
+   "Conclusion",
+   "References"
+  ],
+  "PMC12086256": [
+   "Therapeutic targeting of VEGF/VEGFR signaling",
+   "Conclusion and perspective",
+   "References"
+  ],
+  "PMC11117514": [
+   "4. VEGF as a Biomarker in Heart Diseases",
+   "5. Clinical and Therapeutic Use of VEGF in Heart",
+   "6. VEGF Inhibition in Therapies and Their Influence on Cardiovascular Outcomes",
+   "9. Conclusions",
+   "References"
+  ],
+  "PMC13746687": [
+   "Integrated cardiovascular surveillance and cardioprotection in the management of anthracycline- and/or VEGF-A/VEGFR inhbitors-based therapies",
+   "Conclusions and future perpectives"
+  ],
+  "PMC13160817": [
+   "Conclusion"
+  ],
+  "PMC13705326": [
+   "6. VEGF Inhibition: Therapeutic Applications, Resistance, and Future Directions",
+   "8.1. Proactive Monitoring and Risk Assessment",
+   "8.2. Management of VEGF-TKI-Induced Hypertension",
+   "8.3. Emerging Mechanism-Based Therapeutic Strategies",
+   "8.4. Future Directions"
+  ],
+  "PMC13560215": [
+   "Conclusion"
+  ],
+  "PMC13029070": [
+   "1.4. Monitoring Challenges",
+   "6. Translational Perspectives and Future Directions",
+   "7. Targeted Preventative Treatment Strategies",
+   "8. Conclusions",
+   "References"
+  ],
+  "PMC13216190": [
+   "Impediments to the management of blood pressure in patients with HCC",
+   "Management strategies for hypertension related to systemic therapy in hepatocellular carcinoma",
+   "References"
+  ],
+  "PMC11602306": [
+   "4 Targeting proteostasis to prevent drug-induced cardiotoxicity",
+   "5 Monitoring proteostasis to assess potential cardiotoxicity",
+   "6 Conclusion",
+   "References"
+  ],
+  "PMC11983411": [
+   "6 Strategies for prevention and management of CFZ-induced CVAEs",
+   "7 Conclusion"
+  ],
+  "PMC13424589": [
+   "Patient-specific modifiers of cardiotoxicity risk in multiple myeloma therapies",
+   "Cytokine-mediated inflammation, endothelial dysfunction, and cardiac impairment in CAR-T therapy",
+   "TNF-\u03b1 as a therapeutic target: integrated mechanistic insights and future directions",
+   "Monitoring and mitigation strategies",
+   "Converging mechanistic pathways across therapeutic classes",
+   "Conclusions",
+   "References"
+  ],
+  "PMC13392875": [
+   "Conclusions",
+   "Therapeutic translation of ubiquitin pathway insights"
+  ],
+  "PMC13451158": [
+   "Proteostasis As a Unifying Lens for Mechanism\u2013Disease\u2013Therapy Integration",
+   "Implications For Cardio\u2010Oncology and Therapeutic Targeting",
+   "Therapeutic Implications of Proteostasis Dysregulation at the Cancer\u2013CVDs Interface",
+   "Clinical Trials Targeting Proteostasis Pathways: Efficacy and Cardiac Risk",
+   "Biomarkers of Proteostasis Imbalance and Precision Medicine Implications",
+   "Conclusion and Future Perspectives",
+   "References"
+  ],
+  "PMC6316637": [
+   "4. Autophagy as Potentially Therapeutic Target in Cardiac Disease",
+   "5. Conclusions",
+   "References"
+  ],
+  "PMC13299037": [
+   "THERAPEUTIC IMPLICATIONS, FROM GLOBAL FLUX TO CARGO SELECTIVITY",
+   "CONCLUSIONS AND FUTURE PERSPECTIVES",
+   "REFERENCES"
+  ]
+ },
+ "summary": {
+  "declared_gene_source_citations": 269,
+  "citations_confirmed_in_full_text": 269,
+  "citation_confirmation_rate": 1.0,
+  "genes_total": 78,
+  "genes_with_two_or_more_confirmed_sources": 78,
+  "citations_confirmed_section_restricted": 269,
+  "genes_with_two_or_more_confirmed_sources_section_restricted": 78,
+  "citations_confirmed_unambiguous_symbols": 267,
+  "genes_with_two_or_more_confirmed_sources_unambiguous": 77
+ }
+}

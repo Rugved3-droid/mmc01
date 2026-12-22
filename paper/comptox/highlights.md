@@ -1,0 +1,5 @@
+- Pre-registered network proximity recovers the dexrazoxane-TOP2B cardiotoxicity axis
+- A non-AI full-text scan confirmed all 269 AI-extracted gene-source citations
+- Independent code reproduced the interactome, drug targets and headline distances
+- A negative control with broad cardiac pharmacology was among the most proximal
+- Top-quartile specificity gates are mis-calibrated; use background distributions
