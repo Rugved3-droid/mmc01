@@ -6,8 +6,9 @@ configuration, code, results, figures, every protocol deviation, and the sealed
 ground truth that was never opened.
 
 **Paper:** *Pre-registered interactome analysis of four cancer-therapy
-cardiotoxicity mechanisms recovers the dexrazoxane–topoisomerase-2β axis.*
-Parmar R, Fahim M, Budzikowski A. SUNY Downstate Health Sciences University.
+cardiotoxicity mechanisms, with deterministic verification of an AI-assisted
+pipeline.* Parmar R, Fahim M, Budzikowski A. SUNY Downstate Health Sciences
+University. Submission package in `paper/comptox/`.
 
 ## Headline results
 
@@ -21,6 +22,36 @@ Parmar R, Fahim M, Budzikowski A. SUNY Downstate Health Sciences University.
 The method recovers the one cardioprotection pair the field agrees on, through
 the gene that actually mediates the toxicity, and separates cardioprotectants
 from drugs in general. It does **not** achieve drug-level specificity.
+
+## Verification of the AI-assisted steps
+
+Parts of this study were AI-assisted: the pipeline code, the blinded extraction
+of module genes from the seed literature, and portions of the manuscript draft.
+Three programs re-derive that work **without using a language model**. Each
+reads only the frozen inputs and the frozen analysis outputs, and each reports
+its disagreements as well as its agreements.
+
+| Programme | What it re-derives | Result |
+|---|---|---|
+| `src/audit_extraction.py` | every declared gene–source citation, against publisher full text fetched by `src/audit_fetch_fulltext.py` | 269/269 citations confirmed; 78/78 module genes keep two or more confirmed sources |
+| `src/audit_targets.py` | every drug–target set, from the frozen DGIdb and HGNC files | 22/22 agents reproduced exactly, median `direction_coverage` included |
+| `src/audit_proximity.py` | the primary interactome and the headline proximity values, by a different code path | LCC 15,726 / 234,156 identical; all six observed distances identical; z within 0.09 |
+
+Two findings survived the audit and are reported in the paper rather than
+repaired: **M3 PDGFRB** is named by a β-specific spelling in only one of its
+four seed sources, the other three writing the receptor-family token `PDGFR`;
+and **M4 MAP3K7** is supported only by `TAK1`, which HGNC also lists for NR2C2,
+though both sources define it as TGF-β-activated kinase 1. Raw outputs are the
+JSON files in `audit/`.
+
+`src/audit_sensitivity.py` adds three exploratory analyses: restricting to
+drug–target edges with a recorded direction (which strengthens the positive
+control and attenuates the false positive), Gate 4 under alternative
+negative-control sets, and M3 without PDGFRB. No recorded gate verdict was
+revised by any of them.
+
+Retrieved publisher full text is **not** redistributed here; it is retrievable
+by the PMCIDs in `paper/comptox/supplementary/TableS3_seed_sources.tsv`.
 
 ## Integrity design
 
@@ -63,6 +94,21 @@ python -I src/make_figures.py
 python -I src/verify_numbers.py          # audits 49 claims + seal integrity
 ```
 
+Verification and the Computational Toxicology package:
+
+```bash
+python -I src/audit_fetch_fulltext.py        # 34 seed articles from Europe PMC
+python -I src/audit_extraction.py            # deterministic re-extraction
+python -I src/audit_targets.py               # independent drug-target re-derivation
+python -I src/audit_proximity.py 700         # independent graph rebuild (~20 min)
+python -I src/audit_sensitivity.py           # three sensitivity analyses
+python -I src/make_figure4.py
+python -I src/build_references_comptox.py --write
+python -I src/build_supplementary.py
+python -I src/build_comptox.py               # paper/comptox/submission/
+python -I src/verify_comptox.py              # 69 checks, 0 failures
+```
+
 Shortest-path distance matrices (~716 MB) are regenerable and not redistributed.
 
 `src/analyze.py` is the post-unsealing analysis. It refuses to run without a
@@ -81,6 +127,9 @@ A large language model (Claude, Anthropic) was used as a computational assistant
 it implemented the pipeline, performed the blinded literature extraction for
 module construction, and drafted portions of the manuscript. No language model is
 an author. All analytic decisions and the final interpretation are the authors'.
+That assistance is verified rather than merely disclosed — see **Verification of
+the AI-assisted steps** above. No figure was generated or altered by an AI tool;
+all figures are plotted from the analysis outputs by the code in `src/`.
 
 ## Licence
 

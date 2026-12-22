@@ -1,0 +1,24 @@
+{
+  "title": "MMC-01: pre-registered interactome analysis of four cancer-therapy cardiotoxicity mechanisms, with deterministic verification of an AI-assisted pipeline",
+  "description": "<p>Complete record of the MMC-01 study: the pre-registration protocol, frozen configuration, analysis code, results, figures, every protocol deviation, the sealed ground truth that was never opened, and the three verification programs that re-derive the study's AI-assisted steps without using a language model.</p><p>Key integrity hashes: sealed outcomes 16a1bf84d9369805e773bf2cc0dc624db0816865fc906c9d451826d2cf53fb50; committed predictions 56018d7324ebf2543f850f11e4669cab4124a2d35f03349a3c55e0f2a34ee63a; frozen modules 95f84b7b46e8d3ae08afe8d0b03ba1913c7c3906f315b5e2f060d8ccf8ba2c65.</p>",
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {"name": "Parmar, Rugved", "affiliation": "SUNY Downstate Health Sciences University, Brooklyn, NY, USA"},
+    {"name": "Fahim, Md", "affiliation": "SUNY Downstate Health Sciences University, Brooklyn, NY, USA"},
+    {"name": "Budzikowski, Adam", "affiliation": "SUNY Downstate Health Sciences University, Brooklyn, NY, USA"}
+  ],
+  "keywords": [
+    "network proximity",
+    "cardio-oncology",
+    "anthracycline cardiotoxicity",
+    "topoisomerase-2beta",
+    "pre-registration",
+    "model verification",
+    "AI-assisted analysis"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://github.com/Rugved3-droid/mmc01", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
