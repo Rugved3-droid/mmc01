@@ -39,8 +39,9 @@ computational assistant for the pipeline, the literature extraction and part of
 the drafting, and that no evidence of independent verification of the
 AI-generated material had been supplied. We regard that as a fair objection, and
 this manuscript is a de novo study that answers it with evidence rather than with
-assurance. Three verification programs were written and executed, each reported
-in the Methods, the Results and the Supplementary material:
+assurance. Three verification programs were written and executed, and the extraction was
+additionally re-done by a co-author. All four are reported in the Methods, the
+Results and the Supplementary material:
 
 1. The full text of all 34 seed reviews was retrieved from Europe PMC and
    re-scanned by a deterministic dictionary scanner that uses no language model.
@@ -54,6 +55,11 @@ in the Methods, the Results and the Supplementary material:
 3. The primary interactome was rebuilt from the frozen STRING distribution by a
    different code path and the headline distances recomputed; the node and edge
    counts and the observed closest-distance values reproduced exactly.
+4. Separately from the programs, the second author re-read all 34 seed articles
+   and re-derived the module genes under the construction rules, concurring with
+   the frozen lists; no gene was added, removed or reassigned. He was not
+   blinded to those lists, and we say so in the limitations rather than claim
+   more than the check supports.
 
 We also now state explicitly what the earlier version left ambiguous: six of the
 sixteen cardioprotectants return no record in DGIdb under their base name alone

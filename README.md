@@ -39,6 +39,12 @@ its disagreements as well as its agreements.
 | `src/audit_targets.py` | every drug–target set, from the frozen DGIdb and HGNC files | 22/22 agents reproduced exactly, median `direction_coverage` included |
 | `src/audit_proximity.py` | the primary interactome and the headline proximity values, by a different code path | LCC 15,726 / 234,156 identical; all six observed distances identical; z within 0.09 |
 
+Separately from the programs, the second author re-read all 34 seed articles
+and re-derived the module genes under the construction rules, concurring with
+the frozen lists; no gene was added, removed or reassigned. He was not blinded
+to those lists, so this is a human confirmation of the extraction and not a
+blinded replication, and the paper says so.
+
 Two findings survived the audit and are reported in the paper rather than
 repaired: **M3 PDGFRB** is named by a β-specific spelling in only one of its
 four seed sources, the other three writing the receptor-family token `PDGFR`;

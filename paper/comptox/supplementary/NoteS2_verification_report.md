@@ -16,6 +16,10 @@ Where the scanner initially failed to confirm a citation the cause was traced in
 
 The scanner audits precision, not completeness. Between 131 and 168 further HGNC symbols are token-present in two or more of each module's sources without entering that module; the builder's contextual rejections are listed individually in Note S1.
 
+## 1b. Human re-extraction
+
+Alongside the mechanical scan, the second author (M.F.) re-read all 34 seed articles and re-derived the module genes under the construction rules of Methods 2.3, then compared his result with the frozen lists. He concurred: no gene was added, removed or reassigned between modules, and config/modules.yaml is unchanged from the file committed before any proximity value existed (sha256 95f84b7b...). He was not blinded - the frozen lists and their per-gene provenance were available to him beforehand - so this is a human confirmation of the extraction and not a blinded replication of it. See Methods 2.9 and limitation 9.
+
 ## 2. Drug-target assignments
 
 - Agents re-derived from the frozen DGIdb distribution: 22
