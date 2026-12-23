@@ -17,9 +17,29 @@ Everything below is in `paper/comptox/submission/`.
 | Conflict of Interest / Declaration | `DeclarationOfCompetingInterest.docx` | upload **in addition to** completing the declarations tool |
 | Cover Letter | `CoverLetter.docx` | |
 
-Research-data link, when asked: **`10.5281/zenodo.25547575`** — the concept
-DOI, which resolves to the newest version. Do not give the version DOI
-(`...576`), which pins to one snapshot.
+## The research-data fields, verbatim
+
+The portal asks for a link that "will be published verbatim" and must start
+with `https://`, plus a dataset title. Paste exactly:
+
+**Link to data repository**
+
+    https://doi.org/10.5281/zenodo.25547575
+
+**Title of the data set**
+
+    MMC-01: pre-registered interactome analysis of four cancer-therapy cardiotoxicity mechanisms, with deterministic verification of an AI-assisted pipeline
+
+Use the `doi.org/` form, not the `zenodo.org/records/25547576` URL the browser
+shows after following it: the record URL pins to one snapshot, whereas the
+concept DOI resolves to the newest version. Checked end to end:
+`doi.org/10.5281/zenodo.25547575` → `zenodo.org/doi/...` →
+`zenodo.org/records/25547576` (200).
+
+The title is the Zenodo record's own title, copied exactly, so that a reader
+following the link lands on a page whose heading matches. This field generates
+the published Data availability statement; the manuscript's own Data
+availability section names the same two DOIs, so the two agree.
 
 ## "Abstract" versus "Graphical Abstract"
 
