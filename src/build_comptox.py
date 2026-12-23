@@ -220,6 +220,59 @@ This research did not receive any specific grant from funding agencies in the pu
 Author signatures are not required by the journal for this declaration."""
 
 
+def extract(md, start_marker, end_marker):
+    body = md.split(start_marker, 1)[1].split(end_marker, 1)[0]
+    return [l.rstrip() for l in body.strip().splitlines()]
+
+
+def build_abstract_and_titlepage(md_path):
+    """Elsevier item types often include a standalone 'Abstract' and a
+    'Title Page'. The abstract item wants the abstract TEXT; the graphical
+    abstract is a separate, explicitly named item."""
+    md = md_path.read_text(encoding="utf-8")
+    title = md.splitlines()[0].lstrip("# ").strip()
+
+    # ---- Abstract.docx and Abstract.txt
+    abs_lines = extract(md, "## Abstract", "## 1. Introduction")
+    doc = base_doc(11, 1.5)
+    h = doc.add_heading("", level=1)
+    write_runs(h, "Abstract")
+    plain = []
+    for line in abs_lines:
+        if not line.strip():
+            continue
+        par = doc.add_paragraph()
+        par.paragraph_format.space_after = Pt(8)
+        write_runs(par, line)
+        plain.append(TAGS.sub("", line).replace("**", "").replace("\\*", "*"))
+    doc.save(OUT / "Abstract.docx")
+    (OUT / "Abstract.txt").write_text("\n\n".join(plain) + "\n", encoding="utf-8")
+
+    # ---- TitlePage.docx
+    tp = base_doc(11, 1.5)
+    t = tp.add_heading("", level=0)
+    write_runs(t, title)
+    for line in extract(md, "**Article type:**", "## Abstract"):
+        if not line.strip():
+            tp.add_paragraph()
+            continue
+        par = tp.add_paragraph()
+        write_runs(par, line)
+    for extra in (
+            "Funding: This research did not receive any specific grant from "
+            "funding agencies in the public, commercial, or not-for-profit sectors.",
+            "Declaration of competing interest: The authors declare that they "
+            "have no known competing financial interests or personal "
+            "relationships that could have appeared to influence the work "
+            "reported in this paper.",
+            "Data availability: archived at https://doi.org/10.5281/zenodo.25547575 "
+            "(concept DOI) and https://github.com/Rugved3-droid/mmc01."):
+        q = tp.add_paragraph()
+        q.paragraph_format.space_before = Pt(8)
+        q.add_run(extra)
+    tp.save(OUT / "TitlePage.docx")
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -227,6 +280,7 @@ def main():
 
     md_to_docx(CTX / "manuscript.md", OUT / "Manuscript.docx",
                size=11, spacing=2.0, numbered=True)
+    build_abstract_and_titlepage(CTX / "manuscript.md")
     md_to_docx(CTX / "cover_letter.md", OUT / "CoverLetter.docx",
                size=11, spacing=1.15, numbered=False, title0=False)
     md_to_docx(CTX / "highlights.md", OUT / "Highlights.docx",
