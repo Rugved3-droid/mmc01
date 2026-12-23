@@ -1,36 +1,18 @@
 # Open items before uploading to Computational Toxicology
 
 Everything in `submission/` is built and internally verified
-(`python -I src/verify_comptox.py` — 69 checks, 0 failures). The items below
+(`python -I src/verify_comptox.py` — 71 checks, 0 failures). The items below
 need a human decision or an account the pipeline does not have.
 
 ## Must be done before submitting
 
-1. **Archive DOI.** The journal applies research-data Option C: the data must
-   be deposited in a repository and the link given during submission. The
-   manuscript's Data availability section carries the placeholder
-   `[DATA REPOSITORY DOI TO BE INSERTED AT SUBMISSION]`.
-
-   Prepared: `.zenodo.json` and `CITATION.cff` are in the repository, so the
-   deposit will carry the right title, authors, licence and keywords with no
-   manual metadata entry. The MIT `LICENSE` is already there.
-
-   **Only you can do this, and the order matters.** Zenodo archives a GitHub
-   release only if the integration was switched on *before* the release was
-   created, so the repository has deliberately been left untagged:
-
-   1. Sign in at zenodo.org with GitHub and authorise the account.
-   2. Under *GitHub*, find `Rugved3-droid/mmc01` and flip its switch to **On**.
-   3. Tell me, and I will cut release `v1.0-comptox` with `gh`; or run
-      `gh release create v1.0-comptox --title "MMC-01 v1.0 (Computational
-      Toxicology submission)" --notes-file paper/comptox/OPEN_ITEMS.md`.
-   4. Zenodo mints a DOI within a minute or two. Take the **concept DOI** (the
-      one that always resolves to the newest version), put it in the manuscript
-      in place of the placeholder, and re-run `python -I src/build_comptox.py`.
-
-   Alternative if you would rather not link GitHub: download the repository as a
-   zip and upload it to Zenodo by hand as a new *Software* record. Same DOI,
-   more clicks, and it will not update itself on later releases.
+1. ~~**Archive DOI.**~~ **Done, 2026-12-22.** The repository is archived on
+   Zenodo through its GitHub integration. Concept DOI
+   **10.5281/zenodo.25547575** (resolves to the newest version); this
+   submission's snapshot is `v1.0-comptox`, DOI 10.5281/zenodo.25547576.
+   Both are in the manuscript's Data availability section. The record took
+   its title, authors, licence and keywords from `.zenodo.json`.
+   Give the concept DOI when the submission system asks for the data link.
 
 2. **Co-author approval.** Md Fahim and Adam Budzikowski must approve the
    submission, the author order, the CRediT statement and the competing-interest

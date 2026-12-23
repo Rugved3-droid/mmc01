@@ -201,10 +201,16 @@ require("no duplicate DOIs in the reference list", not dups, str(dups))
 
 # placeholders. One is expected to remain until the author mints the archive
 # DOI; it is reported as an open item rather than as a failure.
-OPEN = ["[DATA REPOSITORY DOI TO BE INSERTED AT SUBMISSION]"]
+OPEN = []
 ph = [x for x in re.findall(r"@@\w+@@|\[[A-Z][A-Z ]{6,}\]", text) if x not in OPEN]
 require("no unresolved placeholders", not ph, str(ph))
 open_items = [x for x in OPEN if x in text]
+
+# the archive DOI must be present and must be the concept DOI
+require("concept DOI in Data availability",
+        "10.5281/zenodo.25547575" in text, "concept DOI")
+require("version DOI recorded too",
+        "10.5281/zenodo.25547576" in text, "version DOI")
 
 # supplementary files present
 for f in ("TableS1_drug_targets.tsv", "TableS2_module_genes.tsv",

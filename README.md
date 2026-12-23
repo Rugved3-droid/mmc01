@@ -1,5 +1,7 @@
 # MMC-01 — Mechanism-Matched Cardioprotection
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25547575.svg)](https://doi.org/10.5281/zenodo.25547575)
+
 Pre-registered network-proximity analysis of four cancer-therapy cardiotoxicity
 mechanisms. This repository is the complete record of the study: protocol,
 configuration, code, results, figures, every protocol deviation, and the sealed
@@ -130,6 +132,14 @@ an author. All analytic decisions and the final interpretation are the authors'.
 That assistance is verified rather than merely disclosed — see **Verification of
 the AI-assisted steps** above. No figure was generated or altered by an AI tool;
 all figures are plotted from the analysis outputs by the code in `src/`.
+
+## Archive
+
+Every release is archived on Zenodo. Concept DOI
+[10.5281/zenodo.25547575](https://doi.org/10.5281/zenodo.25547575)
+always resolves to the newest version; the snapshot accompanying the
+Computational Toxicology submission is `v1.0-comptox`
+([10.5281/zenodo.25547576](https://doi.org/10.5281/zenodo.25547576)).
 
 ## Licence
 
